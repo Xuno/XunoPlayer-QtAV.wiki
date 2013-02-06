@@ -29,7 +29,7 @@ in myproject/myplayer.pro, add
 4. generate Makefile  
 `qmake -r BUILD_DIR=some_dir`  
   YOU MUST use parameter **_-r_** and **_BUILD_DIR=some_dir_**, or the dependence will be broken when building due to my pro structure.  
-  If you are using QtCreator to build the project, you should go to _Projects_->_Build Steps_->_qmake_->_Additional arguments_, add BUILD_DIR=your/buid/dir  
+  If you are using QtCreator to build the project, you should disable shadow build, then go to _Projects_->_Build Steps_->_qmake_->_Additional arguments_, add BUILD_DIR=your/buid/dir  
 
 5. make  
 you player binary will be created in $$BUILD_DIR/bin. If you are in windows, the QtAV dll also be there
