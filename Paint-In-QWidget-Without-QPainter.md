@@ -1,3 +1,5 @@
+Sometimes, we may want paint in QWidget without QPainter, for example, using DirectX api. This document will tell you how to reach it.
+
 ###0. setAttribute(Qt::WA_PaintOnScreen, true)
 
 Document says that if you want to use native painting, the attribute should be true. Otherwise you will see the fuck flicker. 
