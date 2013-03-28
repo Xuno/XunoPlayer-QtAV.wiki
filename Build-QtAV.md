@@ -1,6 +1,14 @@
 - Setup the environment
 
-QtAV depends on FFmpeg, PortAudio and some other optional libraries. You MUST let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
+QtAV depends on FFmpeg, PortAudio and some other optional libraries.
+
+You can download FFmpeg and PortAudio development files for windows from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
+
+You can also download FFmpeg development files from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
+
+Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
+
+You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
 
 GCC will search headers in environment var __*CPATH*__ and libraries in __*LIBRARY_PATH*__. So you can set those vars to include your FFmepg and PortAudio dir.
 
