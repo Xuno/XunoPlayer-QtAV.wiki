@@ -1,0 +1,74 @@
+- Setup the environment
+
+QtAV depends on FFmpeg, PortAudio and some other optional libraries. You MUST let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
+
+GCC will search headers in environment var __*CPATH*__ and libraries in __*LIBRARY_PATH*__. So you can set those vars to include your FFmepg and PortAudio dir.
+
+vc:
+
+    set INCLUDE=ffmpeg_path\include;portaudio_path\include;%INCLUDE%
+    set LIB=ffmpeg_path\lib;portaudio_path\lib;%LIB%
+
+gcc in unix shell environment(including mingw with sh.exe):
+
+    export CPATH=ffmpeg_path/include:portaudio_path/include:$CPATH
+    export LIBRARY_PATH=ffmpeg_path/include:portaudio_path/lib:$LIBRARY_PATH
+
+gcc in windows cmd environment without sh.exe
+
+    set CPATH=ffmpeg_path\include;portaudio_path\include;%CPATH%
+    set LIBRARY_PATH=ffmpeg_path\lib;portaudio_path\lib;%LIBRARY_PATH%
+
+If you are building in QtCreator, goto QtCreator's 'Projects' page and add or append those environment.
+
+- Run qmake
+
+For most platforms, just
+
+    qmake
+    make
+
+It's strongly recommend not to build in source dir.  
+
+    cd your_build_dir
+    qmake QtAV_source_dir/QtAV.pro
+    make
+
+qmake will run check the required libraries at the first time, so you must make sure those libraries can be found by compiler.
+Then qmake will create a cache file _.qmake.cache_ in your build dir. Cache file stores the check results, for example, whether portaudio is available. If you want to recheck, delete _**.qmake.cache**_ and run qmake again
+
+_WARNING_: If you are in windows mingw with sh.exe environment, you may need run qmake twice. I have not find out the reason!
+
+- Make
+
+
+### Build in Windows
+
+You MUST setup the environment before qmake as mention at the beginning.
+
+#### Build In Visual Studio
+
+I don't put any vs project file in QtAV, because it's easy to create by qmake.  
+
+Open cmd
+
+    qmake -r -tp vc QtAV.pro
+
+Then the sln and vcxproj(vcproj) files will be created. Open QtAV.sln in your Visual Studio, Compile it. You may have to set INCLUDE and LIB dir in Visual Studio to ensure that compiler can find FFmepg and portaudio development files.
+
+Another solution is using Qt vs plugin. It will help you to load qmake projects.
+
+#### Build In QtCreator With MSVC
+
+QtCreator will detect VC compiler if it is installed. So it's easy to build in QtCreator
+
+
+#### Build in Command Line VC
+
+I have got VC compiler and win sdk from latest VS2012 Update1. You can download it from http://qtbuild.googlecode.com/files/vs2012-x86.7z
+
+The environment is small but has the almost complete functionality. At least it can build Qt.
+
+# ISSUES
+
+If you want to build a debug version, you may get some link errors. It's not your problem, my qmake projects have some little problem. Just fix it manually yourself.
