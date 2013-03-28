@@ -1,11 +1,8 @@
-- Setup the environment
+## 1. Setup the environment
 
 QtAV depends on FFmpeg, PortAudio and some other optional libraries.
-
 You can download FFmpeg and PortAudio development files for windows from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
-
 You can also download FFmpeg development files from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
-
 Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
@@ -29,7 +26,7 @@ gcc in windows cmd environment without sh.exe
 
 If you are building in QtCreator, goto QtCreator's 'Projects' page and add or append those environment.
 
-- Run qmake
+## 2. Run qmake
 
 For most platforms, just
 
@@ -47,10 +44,13 @@ Then qmake will create a cache file _.qmake.cache_ in your build dir. Cache file
 
 _WARNING_: If you are in windows mingw with sh.exe environment, you may need run qmake twice. I have not find out the reason!
 
-- Make
+## 3. Make
+
+use make, jom, nmake or QtCreator to build it.
 
 
-### Build in Windows
+
+## Build in Windows
 
 You MUST setup the environment before qmake as mention at the beginning.
 
