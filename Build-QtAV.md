@@ -1,18 +1,18 @@
 ## 1. Setup the environment
 
-QtAV depends on FFmpeg, PortAudio and some other optional libraries.
+QtAV depends on FFmpeg, PortAudio and some other optional libraries such as direct2d and xvideo.
 You can download FFmpeg and PortAudio development files for windows from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
-You can also download FFmpeg development files from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
+You can also download FFmpeg development files for windows from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
 Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
 
-GCC will search headers in environment var __*CPATH*__ and libraries in __*LIBRARY_PATH*__. So you can set those vars to include your FFmepg and PortAudio dir.
-
-vc:
+vc compiler will search headers in __*INCLUDE*__ and search libraries in __*LIB*__, so you can set the environment like below if your compile in command line
 
     set INCLUDE=ffmpeg_path\include;portaudio_path\include;%INCLUDE%
     set LIB=ffmpeg_path\lib;portaudio_path\lib;%LIB%
+
+GCC will search headers in environment var __*CPATH*__ and libraries in __*LIBRARY_PATH*__. So you can set those vars to include your FFmepg and PortAudio dir.
 
 gcc in unix shell environment(including mingw with sh.exe):
 
@@ -62,9 +62,9 @@ Open cmd
 
     qmake -r -tp vc QtAV.pro
 
-Then the sln and vcxproj(vcproj) files will be created. Open QtAV.sln in your Visual Studio, Compile it. You may have to set INCLUDE and LIB dir in Visual Studio to ensure that compiler can find FFmepg and portaudio development files.
+Then sln and vcxproj(vcproj) files will be created. Open QtAV.sln in your Visual Studio, Compile it. 
 
-Another solution is using Qt vs plugin. It will help you to load qmake projects.
+Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
 #### Build In QtCreator With MSVC
 
@@ -75,7 +75,7 @@ QtCreator will detect VC compiler if it is installed. So it's easy to build in Q
 
 I have got VC compiler and win sdk from latest VS2012 Update1. You can download it from http://qtbuild.googlecode.com/files/vs2012-x86.7z
 
-The environment is small but has the almost complete functionality. At least it can build Qt.
+The environment is small but has the almost complete functionality for developing C++. At least it can build Qt.
 
 # ISSUES
 
