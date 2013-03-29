@@ -13,7 +13,7 @@ vc 编译器会在环境变量 __*INCLUDE*__ 制定的那些目录搜索头文�
     set LIB=ffmpeg_path\lib;portaudio_path\lib;%LIB%
 
 
-GCC 会在环境变量 __*CPATH*__ 搜索头文件，__*LIBRARY_PATH*__ 里搜索库文件。因此你可以设置这些变量来包含 FFmpeg 和 PortAudio 相关的路径。
+GCC 会在环境变量 __*CPATH*__ 搜索头文件， __*LIBRARY_PATH*__ 里搜索库文件。因此你可以设置这些变量来包含 FFmpeg 和 PortAudio 相关的路径。
 unix shell环境下的 gcc (也包括环境中有sh.exe的mingw环境):
 
     export CPATH=ffmpeg_path/include:portaudio_path/include:$CPATH
