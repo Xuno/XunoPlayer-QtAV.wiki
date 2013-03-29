@@ -7,7 +7,7 @@ Or you can build them your self [Compile FFmpeg and PortAudio](https://github.co
 
 首先你 *必须* 让编译器能找到 FFmpeg 的头文件和库文件.， 否则在 qmake 时会出错。如果你已经把那些文件放到该放的位置了，可以忽略这步。
 
-vc 编译器会在环境变量__*INCLUDE*__ 制定的那些目录搜索头文件， __*LIB*__ 制定的目录搜索库文件，因此如果你使用命令行编译的话可以这样设置环境
+vc 编译器会在环境变量 __*INCLUDE*__ 制定的那些目录搜索头文件， __*LIB*__ 制定的目录搜索库文件，因此如果你使用命令行编译的话可以这样设置环境
 
     set INCLUDE=ffmpeg_path\include;portaudio_path\include;%INCLUDE%
     set LIB=ffmpeg_path\lib;portaudio_path\lib;%LIB%
