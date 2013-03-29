@@ -76,7 +76,3 @@ QtCreator 会检测 VC 编译器，编译过程和 gcc 的差不多，很简单�
 我从  VS2012 Update1 中提取了 VC 编译器和 windows sdk. 可以从这里下载 http://qtbuild.googlecode.com/files/vs2012-x86.7z
 
 这个编译环境很精简但是开发C++的功能很完整，至少能用它成功编译 Qt。
-
-# 已知问题
-
-如果你编译debug版, 有可能会出现链接错误。这是因为我的 qmake 工程写得有点小问题，以后会修复
