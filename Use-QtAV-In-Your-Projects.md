@@ -3,7 +3,7 @@ It's easy to include QtAV in your project. Because it's pro file are well design
 You can see examples in QtAV to know how to use QtAV, or follow the steps below
 
 ## Steps
-###1. Create a subdirs type project and a player
+###1. Create a subdirs type project and a player project
 
 myproject/myproject.pro
 
@@ -12,9 +12,12 @@ myproject/myproject.pro
     myplayer.depends += libQtAV
     libQtAV.file = QtAV/src/libQtAV.pro
 
-###2. Clone/Put QtAV to myproject
+###2. Put QtAV to myproject
+
+You can use `git clone git@github.com:wang-bin/QtAV.git` in myproject/, or copy QtAV to myproject/. It's recommend to use git so that you can checkout the latest code easily.
 
 the directory now is
+
 > myproject/myproject.pro  
 > myproject/myplayer/myplayer.pro  
 > myproject/QtAV/src/libQtAV.pro  
