@@ -41,3 +41,5 @@ or
 
 ###5. make  
 player 会生成在编译目录下的bin目录. 在windows下, QtAV 的 dll文件也会在那里生成
+
+注意：windows 下如果用`qmake`命令（命令行下。QtCreator 默认使用`qmake -r`），则可能需要运行`qmake`两次，否则 make 可能失败
