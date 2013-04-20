@@ -10,7 +10,7 @@ myproject/myproject.pro
     TEMPLATE = subdirs
     SUBDIRS +=  libQtAV  myplayer
     myplayer.depends += libQtAV
-    libQtAV.file = QtAV/src/libQtAV.pro
+    libQtAV.file = QtAV/QtAV.pro
 
 ###2. Put QtAV to myproject
 
@@ -20,6 +20,7 @@ the directory now is
 
 > myproject/myproject.pro  
 > myproject/myplayer/myplayer.pro  
+> myproject/QtAV/QtAV.pro  
 > myproject/QtAV/src/libQtAV.pro  
 > myproject/QtAV/src/libQtAV.pri
 
