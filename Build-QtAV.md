@@ -17,6 +17,7 @@ GCC will search headers in environment var __*CPATH*__ and libraries in __*LIBRA
 gcc in unix shell environment(including mingw with sh.exe):
 
     export CPATH=ffmpeg_path/include:portaudio_path/include:$CPATH
+    export LIBRARY_PATH=ffmpeg_path/lib:portaudio_path/lib:$LIBRARY_PATH
     export LD_LIBRARY_PATH=ffmpeg_path/lib:portaudio_path/lib:$LD_LIBRARY_PATH
 
 gcc in windows cmd environment without sh.exe
