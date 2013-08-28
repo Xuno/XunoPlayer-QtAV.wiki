@@ -9,3 +9,5 @@ http://stackoverflow.com/questions/15596566/running-a-project-in-qt-creator-in-w
 http://mac.softpedia.com/get/Video/QtAV.shtml
 
 http://mac.softpedia.com/progScreenshots/QtAV-Screenshot-135467.html
+
+http://www.cyberforum.ru/qt/thread919332.html
