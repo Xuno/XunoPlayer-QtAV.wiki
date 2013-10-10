@@ -9,6 +9,9 @@ The compiled libraries with msvc support can be found [here](https://sourceforge
 
 ## Build PortAudio
 
+cmake is recommended. It's not difficult.
+
+
 ## Build QtAV
 
 https://github.com/wang-bin/QtAV/wiki/Build-QtAV
