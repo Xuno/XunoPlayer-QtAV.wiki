@@ -3,7 +3,10 @@
 QtAV 依赖 FFmpeg, PortAudio，以及一些可选的库如direct2d, xvideo
 可以从这里下载windows下FFmpeg和PortAudio开发用的文件 [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
 windows 下的 FFmpeg 也可以从这里下载 [Zeranoe](http://ffmpeg.zeranoe.com/builds)
-Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
+或者你自己编译 [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
+
+注意，除了FFmpeg外其它依赖的库要用和编译器对应的版本，比如用 vs 2010 x86 编译器编译QtAV就要使用 vs 2010 x86 编译的portaudio，否则可能出现编译错误或运行时错误。
+
 
 首先你 *必须* 让编译器能找到 FFmpeg 的头文件和库文件.， 否则在 qmake 时会出错。如果你已经把那些文件放到该放的位置了，可以忽略这步。
 
