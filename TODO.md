@@ -13,3 +13,5 @@
 - dxva hd
 - frame on device
 
+- sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
+
