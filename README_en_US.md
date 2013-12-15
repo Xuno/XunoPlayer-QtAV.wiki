@@ -60,7 +60,7 @@ or [Libav](libav.org) (>=0.8) Latest version is recommanded.
 [![Libav](http://libav.org/libav-logo-text.png)](http://libav.org)
 
 2. [Qt 4 or 5](http://qt-project.org/downloads)  
-[![Qt](http://blog.qt.digia.com/wp-content/themes/qt_blog/images/Qt_master_logo_CMYK_noback.gif)](http://qt-project.org)
+[![Qt](http://qt-project.org/images/qt13a/Qt-logo.png)](http://qt-project.org)
 3. [PortAudio v19](http://www.portaudio.com/download.html)  
 [![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
 
