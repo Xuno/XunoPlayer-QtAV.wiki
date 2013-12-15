@@ -33,6 +33,7 @@ QtAV can meet your most demands
 - Dynamically change render engine when playing.
 - Multiple video outputs for 1 player
 - Region of interest(ROI), i.e. video cropping
+- Video eq: brightness, contrast, saturation
 - QML support as a plugin
 - Compatiblity: QtAV can be built with both Qt4 and Qt5. QtAV supports
   both FFmpeg(>=0.9) and [Libav](http://libav.org).
@@ -145,13 +146,23 @@ For End Users
 
 An simple player can be found in examples. The command line options is
 
-    player [-vo qt|gl|d2d|gdi|xv] [url/path]
+    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[;vaapi[;ffmpeg]]"] [url/path]
+
+To disable audio output, add `-ao null`
 
 You can choose a paint engine with _-vo_ option. For example, in windows that support Direct2D, you can run
 
     player -vo d2d filename
 
 The default is Qt's paint engine.
+
+
+To select decoder, use `-vd` option. Value can be _dxva_, _vaapi_ and _ffmpeg_, or a list separated by `;` in priority order. For example:
+
+    player -vd "dxva;ffmpeg" filename
+
+will use dxva if dxva can decode, otherwise ffmpeg will be used.
+
 
 #### Default Shortcuts
 
@@ -189,7 +200,7 @@ The default behavior can be replaced by subclassing QObject and call `void AVPla
 4. Stylish GUI based on Qt Graphics View Framework
 5. Document and SDK
 6. Other: better sync method and seeking, tests, playing statistics, etc.
-7. More platform support. Maemo, Android, iOS, BB10 etc. Depends on Qt and FFmpeg for those platforms.  
+7. More platform support. Pi, Maemo, Android, iOS, BB10 etc. Depends on Qt and FFmpeg for those platforms.  
 8. ppa, debian package etc.
 
 Screenshots
@@ -228,7 +239,10 @@ Thanks
 
 [PayPal ![Paypal](http://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://sourceforge.net/p/qtav/wiki/Donate%20%E6%8D%90%E8%B5%A0)
 
-[![Gittip](https://www.gittip.com/assets/10.1.48/logo.png)](https://www.gittip.com/wang-bin)
+[![Support via Gittip](https://rawgithub.com/twolfson/gittip-badge/0.1.0/dist/gittip.png)](https://www.gittip.com/wang-bin)
+
+
+[Gittip ![Gittip](https://www.gittip.com/assets/10.1.51/logo.png)](https://www.gittip.com/wang-bin)
 
 - - -
 
