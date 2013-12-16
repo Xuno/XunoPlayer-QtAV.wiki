@@ -146,16 +146,13 @@ For End Users
 
 An simple player can be found in examples. The command line options is
 
-    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[;vaapi[;ffmpeg]]"] [url/path]
+    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[;vaapi[;ffmpeg]]"] [url|path|pipe:]
 
 To disable audio output, add `-ao null`
 
-You can choose a paint engine with _-vo_ option. For example, in windows that support Direct2D, you can run
+Choose a render engine with _-vo_ option(default is OpenGL). For example, in windows that support Direct2D, you can run
 
     player -vo d2d filename
-
-Default is OpenGL.
-
 
 To select decoder, use `-vd` option. Value can be _dxva_, _vaapi_ and _ffmpeg_, or a list separated by `;` in priority order. For example:
 
