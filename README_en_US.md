@@ -154,7 +154,7 @@ You can choose a paint engine with _-vo_ option. For example, in windows that su
 
     player -vo d2d filename
 
-The default is Qt's paint engine.
+Default is OpenGL.
 
 
 To select decoder, use `-vd` option. Value can be _dxva_, _vaapi_ and _ffmpeg_, or a list separated by `;` in priority order. For example:
