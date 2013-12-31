@@ -12,6 +12,16 @@
 
 - dxva hd
 - frame on device
+- direct render with hwa renderers
+- SSE4 optimized copy
 
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
 
+####Additional component
+- option parser
+- slave mode use socket and then use option parser (https://github.com/dantas/QtAV/commit/a0d93f93a6c8b3b0faea379edb42187cb87a476c)
+- log module and log viewer
+- config module and a gui one
+
+#### Player
+- QML player
