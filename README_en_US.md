@@ -42,9 +42,7 @@ QtAV can meet your most demands
 ### Extensible Framework (work in progress)
 
   QtAV currently uses FFmpeg to decode video, convert image and audio data, and uses PortAudio to play
-  sound. Every part in QtAV is designed to be extensible. For example, you can write your audio output
-  class using OpenAL, image converting class using cuda to get better performance etc. These features
-  will be added in the feature by default.
+  sound. Every part in QtAV is designed to be extensible. For example, you can write your decoder, audio output for particular platform. [Here is a very good example to add cedar hardware accelerated decoder for A13-OLinuXino	](https://github.com/mireq/QtAV/commit/d7b428c1dae66b2a85b7a6bfa7b253980b5b963c)
 
 
 # For Developers
@@ -131,6 +129,7 @@ QtAV can also be used in **Qml**
 
 - [Fork](https://github.com/wang-bin/QtAV/fork) QtAV project on github and make a branch. Commit in that branch, and push, then create a pull request to be reviewed and merged.
 - [Create an issue](https://github.com/wang-bin/QtAV/issues/new) if you have any problem when using QtAV or you find a bug, etc.
+- What you can do: translation, writing document, find or fix bugs, give your idea for this project etc.
 
 #### Contributors
 
@@ -229,6 +228,9 @@ Video Wall
 ### [Donate 资助](https://sourceforge.net/p/qtav/wiki/Donate%20%E6%8D%90%E8%B5%A0)
 
 软件由我一人利用空余学习和工作时间开发。如果您觉得不错，可以考虑资助一下
+
+#####What are the financial needs of QtAV?
+- Buy hardware for developing and testing purpose. (lack of AMD card now)
 
 Thanks
 
