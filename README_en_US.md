@@ -102,28 +102,20 @@ QtAV can also be used in **Qml**
 
     import QtQuick 2.0
     import QtAV 1.3
-    Rectangle {
-        width: 640
-        height: 360
-        color: "black"
+    Item {
         VideoOut {
-            id: vo
             anchors.fill: parent
+            source: player
         }
-        AVPlayer {
+        AVPlayer { //or MediaPlayer
             id: player
-            videoOut: vo
+            source: "test.mp4"
         }
         MouseArea {
             anchors.fill: parent
-            onClicked: {
-                player.source = "test.mp4"
-                player.play()
-            }
+            onClicked: player.play()
         }
     }
-
-
 
 ### How To Contribute
 
@@ -214,9 +206,9 @@ IP camera using QtAV. OS: Fedora 18 (some developers from Italy http://www.selco
 
 ![Alt text](https://sourceforge.net/projects/qtav/screenshots/ip_camera.jpg "ip camera")
 
-Rotate a video item
+QMLPlayer on ubuntu
 
-![Alt text](https://sourceforge.net/p/qtav/screenshot/QtAV_videoitem.jpg "rotated video")
+![QMLPlayer](https://a.fsdn.com/con/app/proj/qtav/screenshots/Player-QtAV+QML.png/182/137 "QMLPlayer")
 
 Video Wall
 
