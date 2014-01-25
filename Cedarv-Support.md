@@ -4,7 +4,6 @@ http://olimex.wordpress.com/2013/12/17/qtav-running-on-a13-olinuxino-wifi-with-h
 
 video: http://www.youtube.com/watch?v=u3mvDe3GBPI
 
-screenshot
 ![QtAV on A13](https://sourceforge.net/p/qtav/screenshot/QtAV%2Bqmlvideofx_on_Olinuxino%2Bcedar%2Bhardware%2Bdecoding.jpg "QtAV+Cedarv")
 
 source code: https://github.com/mireq/QtAV
