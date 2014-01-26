@@ -23,13 +23,13 @@
 - Use OpenGL shaders if possible. Currently is only available for ES2. But most desktop OpenGL support shaders. 
 - Redesign VideoFrame class to support buffers in both device and host. Thus no copy required. e.g. DXVA, VAAPI has direct rendering api.
 ref: qtmmwidgets
+- OpenVG or GL text renderering, dwrite text renderering
 - D3D and DDraw: not that important.
 
 ####Filters
 - Integrate libavfilter
 - Write some hardware accelerated filters using OpenCL/GLSL/CUDA. For example, stero 3d, yuv<->rgb, hue/contrast/brightness/gamma/sharp
 - Audio filters
-- OpenVG or GL text renderering, dwrite text renderering
 - IPP
 
 #### Error control
