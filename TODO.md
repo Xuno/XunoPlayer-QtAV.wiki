@@ -1,6 +1,8 @@
 #### MISC
+- qtav.org website
+- Enable all features using my another project: https://github.com/wang-bin/dllapi
 - global delay to sync
-- SDK document
+- SDK document(doxygen seems greate)
 - ring buffer instead of queue
 - tests and benchmark
 - osd, statistics, media meta data
@@ -17,6 +19,7 @@
 - OpenAL enhancement.
 - OpenSL support.
 - AudioFrame 
+- ALSA, PulseAudio
 
 
 ####Rendering
@@ -52,4 +55,4 @@ ref: qtmmwidgets
 - XVMC?
 
 #### Player
-- QMLPlayer
+- QMLPlayer. Morden UI
