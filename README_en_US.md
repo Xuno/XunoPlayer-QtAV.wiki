@@ -204,7 +204,7 @@ IP camera using QtAV. OS: Fedora 18 (some developers from Italy http://www.selco
 
 QMLPlayer on ubuntu
 
-![QMLPlayer](https://a.fsdn.com/con/app/proj/qtav/screenshots/Player-QtAV+QML.png "QMLPlayer")
+![QMLPlayer](https://sourceforge.net/p/qtav/screenshot/QMLPlayer%2BQtAV.jpg "QMLPlayer")
 
 Video Wall
 
