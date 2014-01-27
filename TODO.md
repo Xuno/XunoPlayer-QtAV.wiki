@@ -1,4 +1,5 @@
 #### MISC
+- LOGO!
 - qtav.org website
 - Enable all features using my another project(libswresample tested): https://github.com/wang-bin/dllapi
 - SDK document(doxygen seems greate)
