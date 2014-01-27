@@ -62,7 +62,7 @@ or [Libav](libav.org) (>=0.8) Latest version is recommanded.
 3. [PortAudio v19](http://www.portaudio.com/download.html)  
 [![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
 
-or ![OpenAL](http://zh.wikipedia.org/wiki/File:OpenAL_logo.png)
+or OpenAL ![OpenAL](http://zh.wikipedia.org/wiki/File:OpenAL_logo.png "OpenAL")
 
 The required development files for MinGW can be found in sourceforge
 page: [depends](https://sourceforge.net/projects/qtav/files/depends)
@@ -184,19 +184,8 @@ Before QtAV 1.3.1, the default behavior can be replaced by subclassing QObject a
 
 
 # TODO
-Read https://github.com/wang-bin/QtAV/wiki/TODO for detail.
 
-- Component framework
-- Subtitle
-- Filters: filter api. integrate all filters in libavfilter.
-- Hardware acceleration using DirectX, NVIDIA Cuda, ATI UVD, Intel IPP, OpenCL and OpenGL:
-  * decoding: DXVA, XvBA, cuvid, VAAPI
-  * image, audio and text filters
-  * rendering: DirectX
-- Document and SDK
-- Other: better sync method and seeking, tests, playing statistics, etc.
-- More platform support. Pi, Maemo, Android, iOS, BB10 etc. Depends on Qt and FFmpeg for those platforms.  
-- ppa, debian package etc.
+Read https://github.com/wang-bin/QtAV/wiki/TODO for detail.
 
 Screenshots
 ----------
