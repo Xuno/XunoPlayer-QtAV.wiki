@@ -34,7 +34,7 @@ QtAV can meet your most demands
 - Multiple video outputs for 1 player
 - Region of interest(ROI), i.e. video cropping
 - Video eq: brightness, contrast, saturation
-- QML support as a plugin
+- QML support as a plugin. Most playback APIs are compatible with QtMultiMedia module
 - Compatiblity: QtAV can be built with both Qt4 and Qt5. QtAV supports
   both FFmpeg(>=0.9) and [Libav](http://libav.org).
 
@@ -154,7 +154,7 @@ To select decoder, use `-vd` option. Value can be _dxva_, _vaapi_ and _ffmpeg_, 
 
 will use dxva if dxva can decode, otherwise ffmpeg will be used.
 
-QMLPlayer now has less options:
+QMLPlayer has less options now. To use DXVA decoder:
 
     QMLPlayer-vd "DXVA;FFmpeg" filename
 
@@ -178,7 +178,7 @@ QMLPlayer now has less options:
 - Ctrl+Up/Down: speed + / -
 - -> / <-: seek forward / backward
 - Drag and drop a media file to player
-
+- Wheel: zoom in/out
 
 Before QtAV 1.3.1, the default behavior can be replaced by subclassing QObject and call `void AVPlayer::setPlayerEventFilter(QObject *obj)` (use null to disable).
 
