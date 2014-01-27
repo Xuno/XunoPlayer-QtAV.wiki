@@ -17,7 +17,7 @@ All options available are: no-openal, no-portaudio, no-direct2d, no-gdiplus, no-
 Disable config.tests
 ====================
 
-config.tests will check what features QtAV can support. It may takes a few seconds. You can add
+config.tests will check what features QtAV can support. It may takes a few seconds. Some you may skip these checking to save time. You can add
 
     CONFIG += no_config_tests
 
@@ -25,7 +25,7 @@ in *QtAV_SRC/user.conf* to disable it then qmake will be faster. But you then mu
 
     CONFIG += config_avresample
 
-in user.conf.
+in *user.conf*.
 
 
 TODO
