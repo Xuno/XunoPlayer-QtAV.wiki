@@ -10,6 +10,15 @@
 - filter factory and manager
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
 
+#### Platform Support
+- Maemo: can build now. No QtQuick support
+- Android: Can build now. Need OpenSL.
+- Raspberry Pi
+- iOS
+- Black Berry
+- WinRT. Win8 app
+- debian PPA
+
 #### Subtitle
 - In which thread? 
 1. VideoThread: store in Statistics.subtitle_only.
@@ -29,7 +38,7 @@ ref: qtmmwidgets
 - OpenVG or GL text renderering, dwrite text renderering
 - D3D and DDraw: not that important.
 
-####Filters
+#### Filters
 - Integrate libavfilter
 - Write some hardware accelerated filters using OpenCL/GLSL/CUDA. For example, stero 3d, yuv<->rgb, hue/contrast/brightness/gamma/sharp
 - Audio filters
@@ -39,7 +48,7 @@ ref: qtmmwidgets
 - Math
 
 
-####Additional component
+#### Additional component
 - option parser
 - slave mode use socket and then use option parser (https://github.com/dantas/QtAV/commit/a0d93f93a6c8b3b0faea379edb42187cb87a476c)
 - log module and log viewer
@@ -51,7 +60,7 @@ ref: qtmmwidgets
 - SSE4 optimized copy. Ref: VLC
 - OMX
 - Cedarv enhancement if I have a device to test
-- ATI solutions.
+- ATI solutions. ATI UVD, XvBA
 - XVMC?
 
 #### Player
