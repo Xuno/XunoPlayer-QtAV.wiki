@@ -1,15 +1,13 @@
 #### MISC
 - qtav.org website
 - Enable all features using my another project: https://github.com/wang-bin/dllapi
-- global delay to sync
 - SDK document(doxygen seems greate)
 - ring buffer instead of queue
 - tests and benchmark
-- osd, statistics, media meta data
+- meta data
 - component model, plugin
 - filter factory and manager
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
-- metadata
 
 #### Platform Support
 - Maemo: can build now. No QtQuick support
@@ -22,8 +20,8 @@
 
 #### Subtitle
 - In which thread? 
-1. VideoThread: store in Statistics.subtitle_only.
-2. Subtitle Thread: 
+- VideoThread: store in Statistics.subtitle_only.
+- Effect
 
 #### Audio
 - OpenAL enhancement.
@@ -44,6 +42,7 @@ ref: qtmmwidgets
 - Write some hardware accelerated filters using OpenCL/GLSL/CUDA. For example, stero 3d, yuv<->rgb, hue/contrast/brightness/gamma/sharp
 - Audio filters
 - IPP
+- DShow filters support(mplayer dsnative?)
 
 #### Error control
 - Math
