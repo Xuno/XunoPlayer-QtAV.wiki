@@ -6,7 +6,7 @@
 - ring buffer instead of queue
 - tests and benchmark
 - osd, statistics, media meta data
-- component model, plugin framework
+- component model, plugin
 - filter factory and manager
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
 
