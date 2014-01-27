@@ -196,7 +196,7 @@ Use QtAV in QML with OpenGL shaders(example is from qtmultimedia. But qtmultimed
 
 QtAV on Mac OS X
 
-![Alt text](https://sourceforge.net/p/qtav/screenshot/mac.jpg "player on Mac")
+![Alt text](https://sourceforge.net/p/qtav/screenshot/mac.jpg "player on OSX")
 
 IP camera using QtAV. OS: Fedora 18 (some developers from Italy http://www.selcomsrl.eu/)
 
