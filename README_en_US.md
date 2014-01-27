@@ -64,8 +64,8 @@ or [Libav](libav.org) (>=0.8) Latest version is recommanded.
 
 or OpenAL ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL")
 
-The required development files for MinGW can be found in sourceforge
-page: [depends](https://sourceforge.net/projects/qtav/files/depends)
+**The required development files for MinGW can be found in sourceforge
+page: [depends](https://sourceforge.net/projects/qtav/files/depends)**
 
 #### Build
 
