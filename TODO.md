@@ -9,6 +9,7 @@
 - component model, plugin
 - filter factory and manager
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
+- metadata
 
 #### Platform Support
 - Maemo: can build now. No QtQuick support
