@@ -62,7 +62,7 @@ or [Libav](libav.org) (>=0.8) Latest version is recommanded.
 3. [PortAudio v19](http://www.portaudio.com/download.html)  
 [![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
 
-or OpenAL ![OpenAL](http://zh.wikipedia.org/wiki/File:OpenAL_logo.png "OpenAL")
+or OpenAL ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL")
 
 The required development files for MinGW can be found in sourceforge
 page: [depends](https://sourceforge.net/projects/qtav/files/depends)
