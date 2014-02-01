@@ -128,7 +128,8 @@ QtAV can also be used in **Qml**
 #### Contributors
 
 - Wang Bin(Lucas Wang) <wbsecg1@gmail.com>: creator, maintainer
-- mireq: Cedarv support. Better qmlvideofx appearance
+- Stefan Ladage <sladage@gmail.com>: QIODevice support
+- Miroslav Bendik <miroslav.bendik@gmail.com>: Cedarv support. Better qmlvideofx appearance
 - Dimitri E. Prado <dprado@e3c.com.br>: issue 70
 - theoribeiro <theo@fictix.com.br>: initial QML support
 - Vito Covito <vito.covito@selcomsrl.eu>: interrupt callback
