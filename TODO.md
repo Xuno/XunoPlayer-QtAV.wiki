@@ -3,6 +3,10 @@
 - qtav.org website
 - Enable all features using my another project(libswresample tested): https://github.com/wang-bin/dllapi
 - SDK document(doxygen seems greate)
+- 3 level API like OpenMAX
+  * AL: use AVPlayer, VideoRenderer is enought
+  * IL: use codec, demuxer, renderer etc
+  * DL: private headers required. e.g. implement decoder
 - ring buffer instead of queue
 - tests and benchmark
 - meta data
