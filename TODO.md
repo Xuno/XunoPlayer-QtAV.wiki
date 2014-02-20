@@ -45,7 +45,7 @@ ref: qtmmwidgets
 #### Filters
 - Integrate libavfilter
 - Write some hardware accelerated filters using OpenCL/GLSL/CUDA. For example, stero 3d, yuv<->rgb, hue/contrast/brightness/gamma/sharp
-- OpenCL, GLSL shader based filter chain.
+- OpenCL, GLSL shader(use FBO) based filter chain. User can add custom cl/shaders
 - Audio filters
 - IPP
 - DShow filters support(mplayer dsnative?)
