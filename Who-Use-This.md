@@ -1,3 +1,5 @@
+www.sportimization.de
+
 Miroslav Bendik made QtAV with CedarX video hardware acceleration running on A13-OLinuXino.
 http://olimex.wordpress.com/2013/12/17/qtav-running-on-a13-olinuxino-wifi-with-hardware-acceleration/
 video: http://www.youtube.com/watch?v=u3mvDe3GBPI
