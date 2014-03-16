@@ -141,7 +141,7 @@ For End Users
 
 An simple player can be found in examples. The command line options is
 
-    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[;vaapi[;ffmpeg]]"] [url|path|pipe:]
+    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[;vaapi[;ffmpeg]]"] [--ffmpeg-log] [url|path|pipe:]
 
 To disable audio output, add `-ao null`
 
