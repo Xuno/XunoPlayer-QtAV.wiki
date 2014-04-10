@@ -1,3 +1,13 @@
+## FFmpeg Build Script
+
+The script is in QtAV/scripts/build_ffmpeg.sh. It supports mingw gcc, msvc(2013), android, maemo5, maemo6(meego), sailfish os etc. It's very simple. Just put the script in ffmpeg source tree and run
+
+    ./build_ffmpeg.sh
+
+To cross build for android, maemo etc, you have to set some vars, for example NDK_ROOT for android. The vars can be set in android-config.sh, maemo5-config.sh etc.
+
+ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
+
 ## Build FFmpeg With MSVC
 
 The difficulty is compiling FFmpeg with msvc. The method can be found on the internet. But there is an easier way. When compiling the latest version of FFmpeg with mingw gcc, the *.lib are also created and installed in /usr/local/bin, which can be linked by msvc.  
@@ -15,3 +25,5 @@ cmake is recommended. It's not difficult.
 ## Build QtAV
 
 https://github.com/wang-bin/QtAV/wiki/Build-QtAV
+
+
