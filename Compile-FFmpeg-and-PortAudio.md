@@ -4,7 +4,7 @@ The script is in QtAV/scripts/build_ffmpeg.sh. It supports mingw gcc, msvc(2013)
 
     ./build_ffmpeg.sh
 
-To cross build for android, maemo etc, you have to set some vars, for example NDK_ROOT for android. The vars can be set in android-config.sh, maemo5-config.sh etc.
+To cross build for android, maemo etc, you have to set some vars, for example NDK_ROOT for android. The vars can be set in config-android.sh, config-maemo5.sh etc.
 
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
