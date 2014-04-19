@@ -8,6 +8,15 @@ To cross build for android, maemo etc, you have to set some vars, for example ND
 
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
+## Build with VC
+
+Open vs prompt, go to msys' bin dir and run
+
+    sh --login -i
+
+Then your are ready to use bash environment and with VC environment. Then go to ffmpeg source dir and run './build_ffmpeg.sh vc'
+
+
 ## Additional Tools for Windows
 
 Your msys may lack of some command line tools that ffmpeg build system needs, such as pr, od, install, pkg-config, nasm. You can download one of build-ffmpeg-win-additinal-tools_msys2/gnuwin32.7z here: https://sourceforge.net/projects/qtav/files/depends/
