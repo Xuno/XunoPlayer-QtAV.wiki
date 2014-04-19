@@ -6,6 +6,10 @@ I write a script to simplify the build. The script is in QtAV/scripts/build_ffmp
 
 To cross build for android, maemo etc, you have to set some vars, for example NDK_ROOT for android. The vars can be set in config-android.sh, config-maemo5.sh etc.
 
+#### Install
+
+    make install prefix=some_dir
+
 ref: http://ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows
 
 ## Build with VC
@@ -16,6 +20,7 @@ Open vs prompt, go to msys' bin dir and run
 
 Then your are ready to use bash environment and with VC environment. Then go to ffmpeg source dir and run './build_ffmpeg.sh vc'
 
+if get error about gawk, just ignore `make -ki`
 
 ## Additional Tools for Windows
 
