@@ -23,7 +23,7 @@ Your msys may lack of some command line tools that ffmpeg build system needs, su
 
 extract and append it's bin dir to PATH. then you can build ffmpeg with gcc or vc.
 
-If you build with vc and not vs2013, you have to download c99wrap
+If you build with vc and not vs2013, you have to download [c99wrap](https://github.com/libav/c99-to-c89/)
 
 
 ## Use MinGW libraries in VC
