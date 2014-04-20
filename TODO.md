@@ -1,7 +1,7 @@
 #### MISC
 - LOGO!
 - qtav.org website
-- Enable all features using my another project(libswresample tested): https://github.com/wang-bin/dllapi
+- Enable all features using my another project(libswresample and cuda tested): https://github.com/wang-bin/dllapi
 - SDK document(doxygen seems greate)
 - 3 level API like OpenMAX
   * AL: use AVPlayer, VideoRenderer is enought
