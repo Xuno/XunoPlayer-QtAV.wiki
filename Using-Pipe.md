@@ -10,4 +10,9 @@ It also supports streams from file number
 
 Using pipe in AVPlayer class is almost the same. Just use "pipe:N" as file name.
 
+#### Named Pipe
+
+    player \\.\pipe\name
+
+
 FFmpeg is powerful, do you think so?
