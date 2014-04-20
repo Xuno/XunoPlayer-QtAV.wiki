@@ -16,10 +16,10 @@
 - blu-ray
 
 #### Platform Support
-- Maemo: can build now. No QtQuick support
-- Android: Can build now. Need OpenSL.
+- Maemo: audio not work now
+- Android: no audio now. Need OpenSL.
 - Raspberry Pi
-- iOS
+- iOS: improve OpenAL
 - Black Berry
 - WinRT. Win8 app
 - debian PPA
@@ -37,7 +37,7 @@
 
 
 ####Rendering
-- Use OpenGL shaders if possible. Currently is only available for ES2. But most desktop OpenGL support shaders. 
+- Rendering YUV with GLSL for QML. 
 - Redesign VideoFrame class to support buffers in both device and host. Thus no copy required. e.g. DXVA, VAAPI has direct rendering api.
 ref: qtmmwidgets
 - OpenVG or GL text renderering, dwrite text renderering
@@ -62,7 +62,7 @@ ref: qtmmwidgets
 - config module and a gui one
 
 #### Hardware decoding
-- Cuda support. Continue the work on `cuda` branch
+- Better CUDA support. No CPU copy, all done in gpu from decoding to filtering to renderering.
 - DXVA HD
 - SSE4 optimized copy. Ref: VLC
 - OMX
