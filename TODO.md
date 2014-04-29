@@ -42,7 +42,7 @@
 ref: qtmmwidgets
 - OpenVG or GL text renderering, dwrite text renderering
 - D3D and DDraw: not that important.
-- D3D surface=>gl texture: http://stackoverflow.com/questions/7686619/mixing-directx-and-opengl
+- D3D surface=>gl texture: http://stackoverflow.com/questions/7686619/mixing-directx-and-opengl  http://developer.download.nvidia.com/opengl/specs/WGL_NV_DX_interop.txt
 
 #### Filters
 - Integrate libavfilter
