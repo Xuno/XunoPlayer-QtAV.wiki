@@ -11,6 +11,7 @@ Example: the following options are equal
 
     QVariantHash opt;
     opt["probesize"] = 4096;
+    player->setOptionsForFormat(opt);
 
 and
 
@@ -18,6 +19,7 @@ and
     avfmt_opt["probesize"] = 4096;
     QVariantHash opt;
     opt["avformat"] = avfmt_opt;
+    player->setOptionsForFormat(opt);
 
 The option above can change the stream latency. See https://trac.ffmpeg.org/wiki/StreamingGuide#Latency
 
