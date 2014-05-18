@@ -22,4 +22,6 @@ and
 The option above can change the stream latency. See https://trac.ffmpeg.org/wiki/StreamingGuide#Latency
 
 
-TODO: command line options
+####TODO
+
+command line options and gui in player example
