@@ -20,4 +20,6 @@ and
     opt["avformat"] = avfmt_opt;
 
 The option above can change the stream latency. See https://trac.ffmpeg.org/wiki/StreamingGuide#Latency
-    opt["vismv"] = "pf";
+
+
+TODO: command line options
