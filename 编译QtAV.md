@@ -5,6 +5,8 @@ QtAV 依赖 FFmpeg, PortAudio，以及一些可选的库如direct2d, xvideo
 windows 下的 FFmpeg 也可以从这里下载 [Zeranoe](http://ffmpeg.zeranoe.com/builds)
 或者你自己编译 [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
+Ubuntu 上portaudio可以通过 `apt-get install portaudio19-dev` 安装
+
 注意，除了FFmpeg外其它依赖的库要用和编译器对应的版本，比如用 vs 2010 x86 编译器编译QtAV就要使用 vs 2010 x86 编译的portaudio，否则可能出现编译错误或运行时错误。
 
 
@@ -32,6 +34,8 @@ windows 无sh.exe的环境下的 gcc
     set LIBRARY_PATH=ffmpeg_path\lib;portaudio_path\lib;%LIBRARY_PATH%
 
 如果使用 QtCreator 进行编译, 打开左边的 '工程' 页面，添加或追加相应的环境变量就行
+
+![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
 
 ## 2. qmake
 
