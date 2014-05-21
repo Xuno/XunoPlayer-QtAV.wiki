@@ -5,6 +5,8 @@ You can download FFmpeg and PortAudio development files for windows from [QtAV s
 You can also download FFmpeg development files for windows from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
 Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
+On ubuntu, you can install portaudio `apt-get install portaudio19-dev`
+
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
 
 vc compiler will search headers in __*INCLUDE*__ and search libraries in __*LIB*__, so you can set the environment like below if your compile in command line
@@ -30,6 +32,7 @@ gcc in windows cmd environment without sh.exe
 
 If you are building in QtCreator, goto QtCreator's 'Projects' page and add or append those environment.
 
+![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
 ## 2. Run qmake
 
 For most platforms, just
