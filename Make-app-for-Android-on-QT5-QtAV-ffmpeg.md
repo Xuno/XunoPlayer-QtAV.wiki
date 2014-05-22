@@ -1,4 +1,4 @@
-This page will be translated into English, and I write as it is.
+This page will be translated into English, I write as it is.
 
 OS для сборки Linux
 
