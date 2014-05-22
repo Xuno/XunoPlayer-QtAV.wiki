@@ -1,6 +1,6 @@
 This page will be translated into English, I write as it is.
 
-OS для сборки Linux
+OS для сборки Linux 32bit
 
 Список нужного софта.
 * OS Linux
