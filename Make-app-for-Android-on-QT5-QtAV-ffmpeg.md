@@ -1,8 +1,6 @@
-This page will be translated into English, I write as it is.
+Host OS for building: Linux, 32bit.
 
-OS для сборки Linux 32bit
-
-Список нужного софта.
+Requirements:
 * OS Linux
 * Android-SDK (Last)
 * Android-NDK (r9d)
@@ -12,20 +10,23 @@ OS для сборки Linux 32bit
 * QtCreator (3.1.0)
 * QtAV (1.3.3 or last git)
 
-Установку Linux, SDK, NDK и Ant пропустим, она стандартна. Не забываем обновить SDK tools, Platform-tools, Build-tools.
+Here we're skipping the standard steps for installation of Linux, SDK, NDK and Ant.
+Don't forget to update SDK Tools, Platform-Tools, Build-Tools.
 
-Я расположил все это в /opt
+I placed all these in /opt:
 SDK - /opt/Android/sdk/
 NDK - /opt/Android/ndk/
 Ant - /opt/apache-ant
 
-## Qt
+## Qt:
 
-Забираем исходники [Qt](http://qt-project.org/downloads), я собирал Qt версии 5.2.1
-Замечу собирать Qt нужно под platform 19 иначе не соберется, после собственные приложения можно будет собирать под любую версию API.
-Распаковываем qt-everywhere-opensource-src-5.2.1.tar.xz , заходим в исходники и запускаем скрипт для сборки самой Qt под платформу Android arm
+Get the sources: [Qt](http://qt-project.org/downloads),(I build Qt 5.2.1)
+Note that Qt should be build for platform 19 unless it wouldn't be built.
+Subsequently, however, your custom applications can be built for any API version.
+Unpack qt-everywhere-opensource-src-5.2.1.tar.xz , go to the sources tree and launch the following script
+to build Qt itself for Android arm platform.
 
-Скрипт для сборки Qt
+The script is:
 
 ```
 #!/bin/sh
@@ -66,14 +67,17 @@ make
 make install
 ```
 
-Если все прошло удачно, то появится директория /opt/qt5/arm, там лежит сборка Qt под Android
+If all went ok, the '/opt/qt5/arm' directory will be created.
+There will be the Qt built for Android there.
 
-## ffmpeg
+## ffmpeg:
 
-Также качаем исходники [ffmpeg source](http://www.ffmpeg.org/download.html)
-Я брал версию 2.2.1
-Распаковываем архив и запускаем скрипт сборки.
-Ключи возможно нужно будет подправить так как ваша система может отличаться от моей, для примера у меня Linux 32bit по этому в конфиге присутствует linux-x86, для 64bit нужно указать linux-x86_64
+Get the sources: [ffmpeg source](http://www.ffmpeg.org/download.html)
+I used version 2.2.1
+Unpack the archive,  and run the following build script.
+Configuration switches can be corrected, for your system can differ from mine. 
+For example, I have Linux-32bit, so the config file contains linux-x86.
+For 64-bit system you should specify linux-x86_64.
 
 ```
 #!/bin/bash
@@ -121,11 +125,11 @@ ADDI_CFLAGS="-marm"
 build_one
 ```
 
-В данном скрипте присутствует запуск стороннего скрипта **configure.ffmpeg-Android2**.
-Дело в том что Android не поддерживает библиотеки вида libblablabla.so.55
-по этому мы именуем библиотеки libblablabla-55.so
+This script runs another external third-party script **configure.ffmpeg-Android2**.
+The issue is that Android does not support shared libraries with names like libblablabla.so.55,
+so that we name libraries this way: libblablabla-55.so
 
-Вот патч для configure
+Here is the patch for configure:
 
 ```diff
 --- ./configure.orig    2014-03-24 02:08:02.000000000 +0400
@@ -155,40 +159,40 @@ build_one
  cflags_filter=echo
 ```
 
-
-После сборки в той-же директории /opt/qt5/arm будут находится библиотеки и заголовочные файлы ffmpeg под Android arm.
+After the build process the headers and libraries of ffmpeg for Android arm will be located in the same directory: '/opt/qt5/arm' 
 
 
 ***
 
 
 ## QtCreator
-Качаем бинарный архив [QtCreator](http://qt-project.org/downloads)
-Я пользовался версией 3.1.0
+Download the binary archive: [QtCreator](http://qt-project.org/downloads)
+I used version 3.1.0
 
-Распаковываем куда вам удобней, для примера /opt/qtcreator
+Unpack it where you like, e.g. '/opt/qtcreator'
 
-Настройка qtcreator минимальна, нужно прописать пути до sdk, ndk, ant и указать где лежит qmake
-/opt/qt5/arm/bin/qmake
+The QtCreator customization is quite minimal.
+Only paths to sdk, ndk, ant should be specified. And also path to qmake, e.g. /opt/qt5/arm/bin/qmake
 
-В интернете есть куча статей со скриншотами как это сделать.
+There many articles with screenshots explaining this on the Internet.
 
 ## QtAV
-Теперь самое главное!
+Now the main things!
 
-Забираем QtAV
+Get QtAV:
 
 ```
 git clone https://github.com/wang-bin/QtAV
 ```
-Возможно придется чуток подправить пути для тестов.
-В директории QtAV/config.test/ содаем файл libpath.pri со следующим содержанием
+
+Paths to the tests will probably have to be corrected slightly.
+Now we create libpath.pri file in QtAV/config.tests/ with the following contents...
 
 ```
 LIBS += -L/opt/qt5/arm/lib
 INCPATH += /opt/qt5/arm/include
 ```
-Во всех тестах касающихся ffmpeg
+... in all tests concerning ffmpeg:
 * avcodec
 * avformat
 * avresample
@@ -196,53 +200,53 @@ INCPATH += /opt/qt5/arm/include
 * swresample
 * swscale
 
-Я сделал вообще во всех тестах
-добавляем строку в файлах QtAV/config.test/*/*.pro
+I did it even in all tests.
+
+Add the following line in QtAV/config.test/*/*.pro files:
 
 ```
 include(../libpath.pri)
 ```
 
-Возможно сделать прямее, но без явного указания где находится ffmpeg тесты не проходили и QtAV не собирался, отключать тесты я не хотел.
+Possibly there can be a better way to do that, but without explicit paths to ffmpeg files all tests failed,  and QtAV couldn't be built. I didn't want to disable the tests.
 
-После запускаем QtCreator
+Then launch QtCreator:
 
 ```
 /opt/qtcreator/bin/qtcreator.sh
 ```
 
-И открываем проект QtAV файл QtAV.pro
-Добавляем комплект Android для armeabi-v7a и собираем проект кнопкой с молотком.
-Появится директория типа такой
+...And open the project QtAV ( QtAV.pro).
+Add Android kit for armeabi-v7a and build the project with the button with a hammer
+The directory will appear like this:
 **build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release**
 
-У вас может быть другая в зависимости от вашего компилятора или вы самостоятельно дали другое название.
-Т.е. у нас есть две директории
+You would have different dependently on you compiler or if you have specified other name.
+So, we have two directories:
 
-**QtAV** - исходники 
-**build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release** - собранная версия
+**QtAV** - sources
+**build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release** - binary built version
 
-При рекомендуемом использовании QtAV в своем проекте у меня периодически возникали разного плана проблемы.
-То дизайнер в qtcreator не видел модуля QtAV то не давал подключить сторонние библиотеки.
-Мы интегрируем QtAV в сам Qt и в дальнейшем будем использовать его как любой другой модуль Qt.
-Для этого надо скопировать некоторые файлы.
+I occasionally had various problems using QtAV in recommended way in my project.
+Once QtCreator couldn't see the QtAV module, then it didn't allow attaching third-party libraries.
+So that we'll integrate QtAV into Qt itself, and then use QtAV like a standard Qt module.
+We'll copy some file for that:
 
 build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release/lib_linux_arm/*  => /opt/qt5/arm/lib
 QtAV/src/QtAV => /opt/qt5/arm/include
 
-Создать директорию /opt/qt5/arm/qml/QtAV и скопировать туда файлы из исходников
+Create directory '/opt/qt5/arm/qml/QtAV' and copy files from sources there:
 QtAV/qml/Video.qml
 QtAV/qml/qmldir
-И продублировать или сделать символическую ссылку
+And duplicate. or create a symbolic link:
 /opt/qt5/arm/lib/libQmlAV.so => /opt/qt5/arm/qml/QtAV/
 
-После находясь в директории /opt/qt5/arm/qml/QtAV/
-Создаем файл **plugins.qmltypes**
+Then create file **plugins.qmltypes** in /opt/qt5/arm/qml/QtAV/ 
 
 ```
 qmlplugindump -nonrelocatable QtAV 1.3
 ```
-Создаем файл QtAV.pc в директории /opt/qt5/arm/lib/pkgconfig/
+Create file QtAV.pc in /opt/qt5/arm/lib/pkgconfig/
 
 ```
 prefix=/opt/qt5/arm
@@ -259,14 +263,15 @@ Cflags: -I${includedir}/QtAV -I${includedir}
 Requires: Qt5Core Qt5OpenGL
 ```
 
-Готово!
+That's all.
 
-## Пробуем создать приложение.
-Открываем qtcreator -> new project -> App -> App Qt Quick
-Выбираем для примера Qt Quick 2.2
-Ставим галочку на комплекте Android
+## Now try create an application:
 
-Создастся чистый проект
+qtcreator -> new project -> App -> App Qt Quick
+Choose, for example Qt Quick 2.2
+Check Android kit in the checkbox.
+
+An empty project will be created.
 
 ```C
 import QtQuick 2.2
@@ -291,7 +296,7 @@ Window {
 }
 ``` 
 
-Меняем его на следующий код
+Change the above into the following:
 
 ```C
 import QtQuick 2.2
@@ -345,9 +350,10 @@ Window {
 }
 ```
 
-Создаем с помощью QtCreator **AndroidManifest** , подойдут настройки по умолчанию.
+Create **AndroidManifest**  with QtCreator.
+The default settings are acceptable.
 
-Добавляем в файл проекта *.pro 
+Add the following lines to the project file *.pro:
 
 ```
 android: LIBS += -L/opt/qt5/arm/lib/ \
@@ -361,9 +367,9 @@ android: LIBS += -L/opt/qt5/arm/lib/ \
                  -lswresample-0
 ```
 
-Все можно запускать, появится выбор виртуальных устройств. Либо нужно будет выбрать из списка любое совместимое устройство или создать новое.
+Now we can launch it. There will appear the virtual device selection. We can choose any compatible device from the list, or create a new one.
 
-После в сборочной директории можно будет забрать APK 
+After that there will be the APK-file in the build directory
 
 build-XXXXXX-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release/android-build/bin/QtApp-debug.apk
 
