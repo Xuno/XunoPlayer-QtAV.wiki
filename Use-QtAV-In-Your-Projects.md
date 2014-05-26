@@ -9,6 +9,7 @@ To use QtAV, just add the following line in your project
 That's all.
 
 
+# For QtAV < 1.3.4
 
 It's easy to include QtAV in your project. Because it's pro file are well designed. For more information about the pro file i use, see my another project: https://github.com/wang-bin/LibProjWizard4QtCreator
 
