@@ -1,3 +1,15 @@
+For QtAV version >= 1.3.4, QtAV can be installed as a Qt5 module easily. Integrating QtAV in your project is very easy. 
+
+First, you have to build QtAV. Then go to building directory, you will find `sdk_install.sh` and `sdk_uninstall.sh` (`sdk_install.bat` and `sdk_uninstall.bat` on windows). Run `sdk_install.sh` or `sdk_install.bat` to install QtAV as a Qt module.
+
+To use QtAV, just add the following line in your project
+
+    Qt += av
+
+That's all.
+
+
+
 It's easy to include QtAV in your project. Because it's pro file are well designed. For more information about the pro file i use, see my another project: https://github.com/wang-bin/LibProjWizard4QtCreator
 
 You can see examples in QtAV to know how to use QtAV, or follow the steps below
