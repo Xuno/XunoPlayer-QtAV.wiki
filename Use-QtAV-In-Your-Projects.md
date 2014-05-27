@@ -4,7 +4,11 @@ First, you have to build QtAV. Then go to building directory, you will find `sdk
 
 To use QtAV, just add the following line in your project
 
-    Qt += av
+    CONFIG += av
+
+For Qt5, use the following works too
+
+    QT += av
 
 That's all.
 
