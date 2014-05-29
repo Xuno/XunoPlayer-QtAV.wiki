@@ -47,12 +47,23 @@ QtAV can meet your most demands
 
 #### Requirements
 
-**development files for MinGW can be found in sourceforge  [depends](https://sourceforge.net/projects/qtav/files/depends)**
+1. [FFmpeg](http://ffmpeg.org) (>=0.9)Latest version is recommanded.
+ 
+[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png)](http://ffmpeg.org)
 
-|[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png ">=0.9")](http://ffmpeg.org)|[![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)|
-|-
-|[![Qt](http://qt-project.org/images/qt13a/Qt-logo.png "Qt4 and 5")](http://qt-project.org)|[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png "v19")](http://www.portaudio.com)|
+or [Libav](libav.org) (>=9.0) Latest version is recommanded.
 
+[![Libav](http://libav.org/libav-logo-text.png)](http://libav.org)
+
+2. [Qt 4 or 5](http://qt-project.org/downloads)  
+[![Qt](http://qt-project.org/images/qt13a/Qt-logo.png)](http://qt-project.org)
+3. [PortAudio v19](http://www.portaudio.com/download.html)  
+[![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
+
+or OpenAL ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL")
+
+**The required development files for MinGW can be found in sourceforge
+page: [depends](https://sourceforge.net/projects/qtav/files/depends)**
 
 #### Build
 
@@ -90,7 +101,6 @@ QtAV can also be used in **Qml**
             onClicked: player.play()
         }
     }
-
 
 ### How To Contribute
 
@@ -135,13 +145,25 @@ QMLPlayer has less options now. To use DXVA decoder:
 
 
 #### Default Shortcuts
-| 
-|-
-| Double click: fullscreen switch | Ctrl+O: open a file | Space: pause/continue | F: fullscreen on/off |
-| I: display quality | T: stays on top on/off | N: next frame. press "Space" to resume | O: OSD|
-| P: replay | Q/ESC: quit | S: stop | R: switch aspect ratio|
-| M: mute on/off | Up / Down: volume + / - | Ctrl+Up/Down: speed + / - | -> / <-: seek forward / backward|
-| Crtl+Wheel: zoom in/out | Drag and drop a media file to player
+
+- Double click: fullscreen switch
+- Ctrl+O: open a file
+- Space: pause/continue
+- F: fullscreen on/off
+- I: switch display quality
+- T: stays on top on/off
+- N: show next frame. Continue the playing by pressing "Space"
+- O: OSD
+- P: replay
+- Q/ESC: quit
+- S: stop
+- R: switch aspect ratio
+- M: mute on/off
+- Up / Down: volume + / -
+- Ctrl+Up/Down: speed + / -
+- -> / <-: seek forward / backward
+- Crtl+Wheel: zoom in/out
+- Drag and drop a media file to player
 
 
 # TODO
