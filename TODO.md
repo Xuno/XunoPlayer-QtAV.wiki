@@ -1,6 +1,5 @@
 #### MISC
 - LOGO!
-- qtav.org website
 - Enable all features using my another project(libswresample and cuda tested): https://github.com/wang-bin/dllapi
 - SDK document(doxygen seems greate)
 - 3 level API like OpenMAX
@@ -9,7 +8,6 @@
   * DL: private headers required. e.g. implement decoder
 - ring buffer instead of queue
 - tests and benchmark
-- meta data
 - component model, plugin
 - filter factory and manager
 - sws filter and other apis. cpu flags. see vlc/modules/video_chroma/swscale.c
@@ -25,8 +23,8 @@
 - debian PPA
 
 #### Subtitle
-- In which thread? 
-- VideoThread: store in Statistics.subtitle_only.
+- In which thread?
+- Use avfilter and write own filter and support direct rendering mode
 - Effect
 
 #### Audio
@@ -63,14 +61,13 @@ ref: qtmmwidgets
 - config module and a gui one
 
 #### Hardware decoding
-- Better CUDA support. No CPU copy, all done in gpu from decoding to filtering to renderering.
+- Better CUDA support. No CPU copy, all done in gpu from decoding to filtering to rendering.
 - DXVA HD
 - DXVA2 + d3d11: https://bugzilla.mozilla.org/show_bug.cgi?id=875247
 - SSE4 optimized copy. Ref: VLC
 - OMX
 - Cedarv enhancement if I have a device to test
 - ATI solutions. ATI UVD, XvBA
-- XVMC?
 
 #### Player
 - QMLPlayer. Morden UI
