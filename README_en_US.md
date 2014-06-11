@@ -112,7 +112,7 @@ QtAV can also be used in **Qml**
 
 - Wang Bin(Lucas Wang) <wbsecg1@gmail.com>: creator, maintainer
 - skaman: aspect ratio from stream
-- Stefan Ladage <sladage@gmail.com>: QIODevice support. Wiki about build QtAV for iOS.
+- Stefan Ladage <sladage@gmail.com>: QIODevice support. Wiki about build QtAV for iOS. Let OpenAL work on OSX and iOS
 - Miroslav Bendik <miroslav.bendik@gmail.com>: Cedarv support. Better qmlvideofx appearance
 - Dimitri E. Prado <dprado@e3c.com.br>: issue 70
 - theoribeiro <theo@fictix.com.br>: initial QML support
