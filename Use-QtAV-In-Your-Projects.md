@@ -10,7 +10,7 @@ For Qt5, use the following works too
 
     QT += av
 
-That's all.
+In addition, you must copy ffmpeg and portaudio/openal libraries to Qt dir manually. Otherwise your application may not able to run in QtCreator. On windows, put the the dlls in QtDir/bin. On linux, put in QtDir/lib
 
 
 # For QtAV < 1.3.4
