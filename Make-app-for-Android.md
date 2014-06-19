@@ -1,14 +1,10 @@
-Host OS for building: Linux, 32bit.
+Tested on linux and OSX
 
 Requirements:
-* OS Linux
-* Android-SDK (Last)
-* Android-NDK (r9d)
-* Apache-ant (1.9.3)
-* Qt (5.2.1)
-* ffmpeg (2.2.1)
+* Qt (>= 5.2)
+* ffmpeg (>= 2.2)
 * QtCreator (3.1.0)
-* QtAV (1.3.3 or last git)
+* QtAV (1.3.4 or last git)
 
 Here we're skipping the standard steps for installation of Linux, SDK, NDK and Ant.
 Don't forget to update SDK Tools, Platform-Tools, Build-Tools.
@@ -185,38 +181,7 @@ Get QtAV:
 git clone https://github.com/wang-bin/QtAV
 ```
 
-Paths to the tests will probably have to be corrected slightly.
-Now we create libpath.pri file in QtAV/config.tests/ with the following contents...
-
-```
-LIBS += -L/opt/qt5/arm/lib
-INCPATH += /opt/qt5/arm/include
-```
-... in all tests concerning ffmpeg:
-* avcodec
-* avformat
-* avresample
-* avutil
-* swresample
-* swscale
-
-I did it even in all tests.
-
-Add the following line in QtAV/config.test/*/*.pro files:
-
-```
-include(../libpath.pri)
-```
-
-Possibly there can be a better way to do that, but without explicit paths to ffmpeg files all tests failed,  and QtAV couldn't be built. I didn't want to disable the tests.
-
-Then launch QtCreator:
-
-```
-/opt/qtcreator/bin/qtcreator.sh
-```
-
-...And open the project QtAV ( QtAV.pro).
+Then launch QtCreator and open the project QtAV ( QtAV.pro).
 Add Android kit for armeabi-v7a and build the project with the button with a hammer
 The directory will appear like this:
 **build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release**
@@ -224,46 +189,7 @@ The directory will appear like this:
 You would have different dependently on you compiler or if you have specified other name.
 So, we have two directories:
 
-**QtAV** - sources
-**build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release** - binary built version
-
-I occasionally had various problems using QtAV in recommended way in my project.
-Once QtCreator couldn't see the QtAV module, then it didn't allow attaching third-party libraries.
-So that we'll integrate QtAV into Qt itself, and then use QtAV like a standard Qt module.
-We'll copy some file for that:
-
-build-QtAV-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release/lib_linux_arm/*  => /opt/qt5/arm/lib
-QtAV/src/QtAV => /opt/qt5/arm/include
-
-Create directory '/opt/qt5/arm/qml/QtAV' and copy files from sources there:
-QtAV/qml/Video.qml
-QtAV/qml/qmldir
-And duplicate. or create a symbolic link:
-/opt/qt5/arm/lib/libQmlAV.so => /opt/qt5/arm/qml/QtAV/
-
-Then create file **plugins.qmltypes** in /opt/qt5/arm/qml/QtAV/ 
-
-```
-qmlplugindump -nonrelocatable QtAV 1.3
-```
-Create file QtAV.pc in /opt/qt5/arm/lib/pkgconfig/
-
-```
-prefix=/opt/qt5/arm
-exec_prefix=${prefix}
-libdir=${prefix}/lib
-includedir=${prefix}/include
-
-Name: QtAV
-Description: Qt AV Library
-Version: 1.3.3
-Libs: -L${libdir} -lQtAV
-Libs.private: -L${libdir} -lQt5Core -lpthread
-Cflags: -I${includedir}/QtAV -I${includedir}
-Requires: Qt5Core Qt5OpenGL
-```
-
-That's all.
+Run `sdk_install.sh` in build dir. This will copy QtAV libraries to Qt dir to make sure we can create apk correctly.
 
 ## Now try create an application:
 
@@ -356,15 +282,7 @@ The default settings are acceptable.
 Add the following lines to the project file *.pro:
 
 ```
-android: LIBS += -L/opt/qt5/arm/lib/ \
-                 -lQmlAV \
-                 -lQtAV \
-                 -lQt5OpenGL \
-                 -lavcodec-55 \
-                 -lavformat-55 \
-                 -lavutil-52 \
-                 -lswscale-2 \
-                 -lswresample-0
+QT += av
 ```
 
 Now we can launch it. There will appear the virtual device selection. We can choose any compatible device from the list, or create a new one.
