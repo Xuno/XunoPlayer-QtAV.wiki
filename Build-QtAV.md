@@ -1,13 +1,22 @@
 ## 1. Setup the environment
 
-QtAV depends on FFmpeg, PortAudio and some other optional libraries such as direct2d and xvideo.
+QtAV depends on FFmpeg, PortAudio or OpenAL and some other optional libraries such as direct2d, libva and xvideo.
+
+On OSX and iOS, OpenAL will be used, so portaudio is not required.
+
 You can download FFmpeg and PortAudio development files for windows from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
 You can also download FFmpeg development files for windows from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
 Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
 On ubuntu, you can install portaudio `apt-get install portaudio19-dev`
 
+On ubuntu >= 14.04, we can use system's libav library. use apt-get to install all libav development packages.
+
+On ubuntu < 14.04, ffmpeg's libswersample or libavresample is missing, so you can't use system's ffmpeg.
+
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
+
+Qt header dir and library dir is always be searched. So the simplest way is putting FFmpeg and other depend libraries there. This should work for all platforms, including android, iOS and meego.
 
 vc compiler will search headers in __*INCLUDE*__ and search libraries in __*LIB*__, so you can set the environment like below if your compile in command line
 
