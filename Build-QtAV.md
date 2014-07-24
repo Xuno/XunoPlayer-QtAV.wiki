@@ -16,6 +16,8 @@ On ubuntu < 14.04, ffmpeg's libswersample or libavresample is missing, so you ca
 
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
 
+Choose 1 of the followings.
+
 #### Put into Qt Header and Lib dir
 
 This is the simplest and best way to let compilers find ffmpeg and other depend libraries. Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
