@@ -26,6 +26,9 @@ PortAudio or OpenAL. To enable all supported features, you must install XVideo a
 
     sudo apt-get install portaudio19-dev libopenal-dev libva-dev libxv-dev
 
+You may have to install vaapi driver to let it work in runtime
+
+    sudo apt-get install libva-glx1 libva-x11-1 libva-drm1
 
 On ubuntu >= 14.04, we can use system's libav library. use apt-get to install all libav development packages.
 
