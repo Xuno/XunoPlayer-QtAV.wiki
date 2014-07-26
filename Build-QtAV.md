@@ -1,18 +1,38 @@
-## 1. Setup the environment
+## 0. Requirement
 
-QtAV depends on FFmpeg, PortAudio or OpenAL and some other optional libraries such as direct2d, libva and xvideo.
+FFmpeg (>=0.11) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended. If you use libav, libavfilter can not use now.
 
-On OSX and iOS, OpenAL will be used, so portaudio is not required.
-
-You can download FFmpeg and PortAudio development files for windows from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends)
+You can download FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
 You can also download FFmpeg development files for windows from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
 Or you can build them your self [Compile FFmpeg and PortAudio](https://github.com/wang-bin/QtAV/wiki/Compile-FFmpeg-and-PortAudio)
 
-On ubuntu, you can install portaudio `apt-get install portaudio19-dev`
+Other requirements are
+
+#### Windows
+
+PortAudio or OpenAL.
+
+#### OSX, iOS
+
+None. System's OpenAL is used
+
+#### Android
+
+OpenAL with OpenSL backend. Currently OpenSL code can not work correctly, but OpenAL works fine.
+
+#### Ubuntu
+
+PortAudio or OpenAL. To enable all supported features, you must install XVideo and VAAPI dev packages.
+
+    sudo apt-get install portaudio19-dev libopenal-dev libva-dev libxv-dev
+
 
 On ubuntu >= 14.04, we can use system's libav library. use apt-get to install all libav development packages.
 
 On ubuntu < 14.04, ffmpeg's libswersample or libavresample is missing, so you can't use system's ffmpeg.
+
+
+## 1. Setup the environment
 
 You *MUST* let your compiler know where FFmpeg headers and libraries are. Otherwise you will get an error when running qmake. If they are already be where they should be, just skip this step.
 
@@ -48,6 +68,7 @@ gcc in windows cmd environment without sh.exe
 If you are building in QtCreator, goto QtCreator's 'Projects' page and add or append those environment.
 
 ![QtCreator Settings](http://wang-bin.github.io/qtav.org/images/qtc-set.jpg "QtCreator Settings")
+
 ## 2. Run qmake
 
 For most platforms, just
