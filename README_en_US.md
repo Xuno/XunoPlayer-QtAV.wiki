@@ -17,11 +17,11 @@ you must adhere to the terms of the license in question.**
 
 QtAV can meet your most demands
 
-- Hardware decoding suppprt: DXVA2, VAAPI, CedarX, CUDA(the 1st player support CUDA on linux?)
+- Hardware decoding suppprt: DXVA2, VAAPI, VDA, CedarX, CUDA(the 1st player support CUDA on linux?)
 - OpenGL and ES2 support for Hi10P and other 16-bit YUV videos (The 1st player/library support in ES2? VLC, XBMC, mplayer does not support now)
-- Seek, pause/resume
 - Video capture in rgb and yuv format
 - OSD and custom filters
+- Subtitle
 - Transform video using GraphicsItemRenderer. (rotate, shear, etc)
 - Playing frame by frame (currently support forward playing)
 - Playing speed control. At any speed.
@@ -35,33 +35,32 @@ QtAV can meet your most demands
 - Video eq: brightness, contrast, saturation, hue
 - QML support as a plugin. Most playback APIs are compatible with QtMultiMedia module
 - Compatiblity: QtAV can be built with both Qt4 and Qt5. QtAV supports
-  both FFmpeg(>=1.0) and [Libav](http://libav.org).
+  both FFmpeg(>=0.11) and [Libav](http://libav.org). Latest FFmpeg release is recommended. 
 
 
-### Extensible Framework (work in progress)
+### Extensible Framework
 
-  QtAV currently uses FFmpeg to decode video, convert image and audio data, and uses PortAudio to play
-  sound. Every part in QtAV is designed to be extensible. For example, you can write your decoder, audio output for particular platform. [Here is a very good example to add cedar hardware accelerated decoder for A13-OLinuXino](https://github.com/mireq/QtAV/commit/d7b428c1dae66b2a85b7a6bfa7b253980b5b963c)
+  Some components in QtAV are designed to be extensible. For example, you can write your decoder, audio output for particular platform. [Here is a very good example to add cedar hardware accelerated decoder for A13-OLinuXino](https://github.com/mireq/QtAV/commit/d7b428c1dae66b2a85b7a6bfa7b253980b5b963c)
 
 
 # For Developers
 
 #### Requirements
 
-1. [FFmpeg](http://ffmpeg.org) (>=0.9)Latest version is recommanded.
+1. [FFmpeg](http://ffmpeg.org) (>=0.11)Latest version is recommanded.
  
 [![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png)](http://ffmpeg.org)
 
-or [Libav](libav.org) (>=9.0) Latest version is recommanded.
+or [Libav](libav.org) (>=9.0) (FFmpeg is preferred)
 
 [![Libav](http://libav.org/libav-logo-text.png)](http://libav.org)
 
 2. [Qt 4 or 5](http://qt-project.org/downloads)  
 [![Qt](http://qt-project.org/images/qt13a/Qt-logo.png)](http://qt-project.org)
-3. [PortAudio v19](http://www.portaudio.com/download.html)  
+3. OpenAL or OpenAL soft ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL") [PortAudio v19](http://www.portaudio.com/download.html)
+or
 [![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
-
-or OpenAL ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL")
+ 
 
 **The required development files for MinGW can be found in sourceforge
 page: [depends](https://sourceforge.net/projects/qtav/files/depends)**
@@ -112,6 +111,7 @@ QtAV can also be used in **Qml**
 #### Contributors
 
 - Wang Bin(Lucas Wang) <wbsecg1@gmail.com>: creator, maintainer
+- Alexander
 - skaman: aspect ratio from stream
 - Stefan Ladage <sladage@gmail.com>: QIODevice support. Wiki about build QtAV for iOS. Let OpenAL work on OSX and iOS
 - Miroslav Bendik <miroslav.bendik@gmail.com>: Cedarv support. Better qmlvideofx appearance
@@ -126,7 +126,7 @@ For End Users
 
 An simple player can be found in examples. The command line options is
 
-    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[cuda[;vaapi[;ffmpeg]]]"] [--ffmpeg-log] [url|path|pipe:]
+    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[cuda[;vaapi[;vda[;ffmpeg]]]]"] [--ffmpeg-log] [url|path|pipe:]
 
 To disable audio output, add `-ao null`
 
@@ -139,10 +139,6 @@ To select decoder, use `-vd` option. Value can be _dxva_, _vaapi_ and _ffmpeg_, 
     player -vd "dxva;ffmpeg" filename
 
 will use dxva if dxva can decode, otherwise ffmpeg will be used.
-
-QMLPlayer has less options now. To use DXVA decoder:
-
-    QMLPlayer-vd "DXVA;FFmpeg" filename
 
 
 #### Default Shortcuts
