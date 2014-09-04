@@ -9,8 +9,7 @@ QtAV has been added to FFmpeg projects page [http://ffmpeg.org/projects.html](ht
 you must adhere to the terms of the license in question.**
 
 
-#### [Download binaries from sourceforge](https://sourceforge.net/projects/qtav)
-#### [Source code on github](https://github.com/wang-bin/QtAV)
+#### [Download binaries from sourceforge](https://sourceforge.net/projects/qtav) , [Source code on github](https://github.com/wang-bin/QtAV)
 
 ### Features
 
@@ -20,10 +19,11 @@ QtAV can meet your most demands
 - OpenGL and ES2 support for Hi10P and other 16-bit YUV videos (The 1st player/library support in ES2? VLC, XBMC, mplayer does not support now)
 - Video capture in rgb and yuv format
 - OSD and custom filters
+- filters in libavfilter, for example stero3d, blur
 - Subtitle
 - Transform video using GraphicsItemRenderer. (rotate, shear, etc)
 - Playing frame by frame (currently support forward playing)
-- Playing speed control. At any speed.
+- Playback speed control. At any speed.
 - Variant streams: locale file, http, rtsp, etc.
 - Choose audio channel
 - Choose media stream, e.g. play a desired audio track
@@ -46,12 +46,13 @@ QtAV can meet your most demands
 
 #### Requirements
 
-[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=0.11)Latest version is recommanded")](http://ffmpeg.org)
-[![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)
 [![Qt](http://qt-project.org/images/qt13a/Qt-logo.png "Qt4.8 or Qt5")](http://qt-project.org)
+[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=0.11)Latest version is recommanded")](http://ffmpeg.org)
 ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL or OpenAL soft") 
+[![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)
 [![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
  
+Latest FFmpeg, Qt5 and OpenAL releases are preferred.
 
 **The required development files for MinGW can be found in sourceforge
 page: [depends](https://sourceforge.net/projects/qtav/files/depends)**
