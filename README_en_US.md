@@ -56,7 +56,7 @@ or [Libav](libav.org) (>=9.0) (FFmpeg is preferred)
 
 2. [Qt 4 or 5](http://qt-project.org/downloads)  
 [![Qt](http://qt-project.org/images/qt13a/Qt-logo.png)](http://qt-project.org)
-3. OpenAL or OpenAL soft ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL") [PortAudio v19](http://www.portaudio.com/download.html)
+3. OpenAL or OpenAL soft ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL") 
 or
 [![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
  
