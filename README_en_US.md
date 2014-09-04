@@ -46,19 +46,11 @@ QtAV can meet your most demands
 
 #### Requirements
 
-1. [FFmpeg](http://ffmpeg.org) (>=0.11)Latest version is recommanded.
- 
-[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png)](http://ffmpeg.org)
-
-or [Libav](libav.org) (>=9.0) (FFmpeg is preferred)
-
-[![Libav](http://libav.org/libav-logo-text.png)](http://libav.org)
-
-2. [Qt 4 or 5](http://qt-project.org/downloads)  
-[![Qt](http://qt-project.org/images/qt13a/Qt-logo.png)](http://qt-project.org)
-3. OpenAL or OpenAL soft ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL") 
-or
-[![PortAudio Logo](http://www.portaudio.com/images/portaudio_logo.png)](http://www.portaudio.com)[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
+[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=0.11)Latest version is recommanded")](http://ffmpeg.org)
+[![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)
+[![Qt](http://qt-project.org/images/qt13a/Qt-logo.png "Qt4.8 or Qt5")](http://qt-project.org)
+![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL or OpenAL soft") 
+[![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
  
 
 **The required development files for MinGW can be found in sourceforge
