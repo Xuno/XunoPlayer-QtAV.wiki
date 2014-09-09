@@ -9,7 +9,7 @@ QtAV has been added to FFmpeg projects page [http://ffmpeg.org/projects.html](ht
 you must adhere to the terms of the license in question.**
 
 
-#### [Download binaries from sourceforge](https://sourceforge.net/projects/qtav) , [Source code on github](https://github.com/wang-bin/QtAV)
+#### [Web site](http://wang-bin.github.io/QtAV), [Download binaries from sourceforge](https://sourceforge.net/projects/qtav) , [Source code on github](https://github.com/wang-bin/QtAV)
 
 ### Features
 
@@ -34,7 +34,7 @@ QtAV can meet your most demands
 - Video eq: brightness, contrast, saturation, hue
 - QML support as a plugin. Most playback APIs are compatible with QtMultiMedia module
 - Compatiblity: QtAV can be built with both Qt4 and Qt5. QtAV supports
-  both FFmpeg(>=0.11) and [Libav](http://libav.org). Latest FFmpeg release is recommended. 
+  both FFmpeg(>=1.0) and [Libav](http://libav.org). Latest FFmpeg release is recommended. 
 
 
 ### Extensible Framework
@@ -47,7 +47,7 @@ QtAV can meet your most demands
 #### Requirements
 
 [![Qt](http://qt-project.org/images/qt13a/Qt-logo.png "Qt4.8 or Qt5")](http://qt-project.org)
-[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=0.11)Latest version is recommanded")](http://ffmpeg.org)
+[![FFmpeg](http://ffmpeg.org/ffmpeg-logo.png "(>=1.0)Latest version is recommanded")](http://ffmpeg.org)
 ![OpenAL](http://upload.wikimedia.org/wikipedia/zh/2/28/OpenAL_logo.png "OpenAL or OpenAL soft") 
 [![Libav](http://libav.org/libav-logo-text.png ">=9.0")](http://libav.org)
 [![PortAudio](http://www.portaudio.com/images/portaudio_logotext.png)](http://www.portaudio.com)
@@ -118,7 +118,7 @@ For End Users
 
 An simple player can be found in examples. The command line options is
 
-    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[cuda[;vaapi[;vda[;ffmpeg]]]]"] [--ffmpeg-log] [url|path|pipe:]
+    player [-ao null] [-vo qt|gl|d2d|gdi|xv] [-vd "dxva[cuda[;vaapi[;vda[;ffmpeg]]]]"] [--no-ffmpeg-log] [url|path|pipe:]
 
 To disable audio output, add `-ao null`
 
@@ -181,22 +181,10 @@ Video Wall
 
 
 ***
-### [Donate 资助](https://sourceforge.net/p/qtav/wiki/Donate%20%E6%8D%90%E8%B5%A0)
-
-软件由我一人利用空余学习和工作时间开发。如果您觉得不错，可以考虑资助一下
-
-#####What are the financial needs of QtAV?
-- Buy hardware for developing and testing purpose. (lack of AMD card now)
-
-Thanks
-
-Now I have received 1150 RMB and 100$
+### Donate 资助
 
 [PayPal ![Paypal](http://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](http://wang-bin.github.io/qtav.org#donate)
-
 [![Support via Gittip](https://rawgithub.com/twolfson/gittip-badge/0.1.0/dist/gittip.png)](https://www.gittip.com/wang-bin)
-
-
 [Gittip ![Gittip](https://www.gittip.com/assets/10.1.51/logo.png)](https://www.gittip.com/wang-bin)
 
 - - -
