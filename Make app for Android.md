@@ -1,126 +1,10 @@
-Tested on linux and OSX
+## FFmpeg and OpenAL
 
-Requirements:
-* Qt (>= 5.2)
-* ffmpeg (>= 2.2)
-* QtCreator (3.1.0)
-* QtAV (1.3.4 or last git)
+Get prebuilt packages from https://sourceforge.net/projects/qtav/files/depends
 
-Here we're skipping the standard steps for installation of Linux, SDK, NDK and Ant.
-Don't forget to update SDK Tools, Platform-Tools, Build-Tools.
+extract and put `include/*` `lib/*` to `QtInstallDir/{include,lib}`
 
-I placed all these in /opt:
-SDK - /opt/Android/sdk/
-NDK - /opt/Android/ndk/
-Ant - /opt/apache-ant
-
-## Qt:
-
-Get the sources: [Qt](http://qt-project.org/downloads),(I build Qt 5.2.1)
-Note that Qt should be build for platform 19 unless it wouldn't be built.
-Subsequently, however, your custom applications can be built for any API version.
-Unpack qt-everywhere-opensource-src-5.2.1.tar.xz , go to the sources tree and launch the following script
-to build Qt itself for Android arm platform.
-
-The script is:
-
-```
-#!/bin/sh
-
-unset QTDIR
-
-NDK_TOOLCHAIN_VERSION=4.8
-PLATFORM=19
-
-export JAVA_HOME=/usr/lib/jdk1.6.0_45
-PATH=$JAVA_HOME/bin:$PATH
-
-export ANDROID_SDK_ROOT=/opt/Android/sdk
-export ANDROID_NDK_ROOT=/opt/Android/ndk
-export ANDROID_API_VERSION=android-$PLATFORM
-export ANDROID_PLATFORM=$PLATFORM
-export ANDROID_NDK_PLATFORM=android-$PLATFORM
-
-
-./configure -v \
-  -prefix /opt/qt5/arm \
-  -xplatform android-g++ \
-  -android-ndk /opt/Android/ndk \
-  -android-sdk /opt/Android/sdk \
-  -android-ndk-host linux-x86 \
-  -android-toolchain-version $NDK_TOOLCHAIN_VERSION \
-  -no-warnings-are-errors \
-  -confirm-license \
-  -opensource \
-  -skip qttranslations \
-  -skip qtwebkit \
-  -skip qtserialport \
-  -skip qtwebkit-examples \
-  -nomake tests \
-  -nomake examples
-
-# use 'make -j <number of cpu cores>' for faster building
-make
-make install
-```
-
-If all went ok, the '/opt/qt5/arm' directory will be created.
-There will be the Qt built for Android there.
-
-## ffmpeg:
-
-Get the sources: [ffmpeg source](http://www.ffmpeg.org/download.html)
-I used version 2.2.1
-Unpack the archive,  and run the following build script.
-Configuration switches can be corrected, for your system can differ from mine. 
-For example, I have Linux-32bit, so the config file contains linux-x86.
-For 64-bit system you should specify linux-x86_64.
-
-
-```
-#!/bin/bash
-
-NDK=/opt/Android/ndk
-SYSROOT=$NDK/platforms/android-14/arch-arm/
-TOOLCHAIN=$NDK/toolchains/arm-linux-androideabi-4.8/prebuilt/linux-x86
-
-function build_one
-{
-./configure \
-   --prefix=$PREFIX \
-   --enable-shared \
-   --disable-static \
-   --disable-programs \
-   --disable-doc \
-   --disable-symver \
-   --disable-encoders \
-   --enable-avdevice \
-   --enable-avresample \
-   --enable-runtime-cpudetect \
-   --enable-memalign-hack \
-   --enable-hwaccels \
-   --cross-prefix=$TOOLCHAIN/bin/arm-linux-androideabi- \
-   --target-os=android \
-   --arch=arm \
-   --enable-cross-compile \
-   --sysroot=$SYSROOT \
-   --extra-cflags="-Os -fpic $ADDI_CFLAGS" \
-   --extra-ldflags="$ADDI_LDFLAGS" $ADDITIONAL_CONFIGURE_FLAG
-
-  make clean
-  # use 'make -j <number of cpu cores>' for faster building
-  make
-  make install
-}
-
-CPU=arm
-PREFIX=/opt/qt5/arm
-ADDI_CFLAGS="-marm"
-
-build_one
-```
-***
-
+You can build ffmpeg your self: https://github.com/wang-bin/QtAV/wiki/Build-FFmpeg
 
 ## QtCreator
 Download the binary archive: [QtCreator](http://qt-project.org/downloads)
@@ -251,4 +135,3 @@ Now we can launch it. There will appear the virtual device selection. We can cho
 After that there will be the APK-file in the build directory
 
 build-XXXXXX-Android_armeabi_v7a_GCC_4_8_Qt_5_2_1-Release/android-build/bin/QtApp-debug.apk
-
