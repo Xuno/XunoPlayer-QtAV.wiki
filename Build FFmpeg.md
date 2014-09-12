@@ -4,9 +4,15 @@ I write a script to simplify the build. The script is in QtAV/scripts/build_ffmp
 
     ./build_ffmpeg.sh
 
-To cross build for android, maemo etc, you have to set some vars, for example NDK_ROOT for android. The vars can be set in config-android.sh, config-maemo5.sh etc.
+You can pass an argument `arg1` to the script, for example `./build_ffmpeg.sh android`. You may have to set some vars in `config-arg1.sh`.
 
-The result headers and libs you need are in `sdk*`
+For example build for android, you have to set
+
+    NDK_ROOT=your/ndk/dir
+
+in config-android.sh.
+
+After building, the result headers and libs you need are in `sdk*`
 
 
 ## Build with VC 2013
