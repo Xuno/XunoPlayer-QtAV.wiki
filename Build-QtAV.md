@@ -1,6 +1,6 @@
 ## 0. Requirement
 
-FFmpeg (>=0.11) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended. If you use libav, libavfilter can not use now.
+FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended(that's what i use). If you use libav, you can not use dxva, vaapi, vda and libavfilter.
 
 You can download FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends/FFmpeg)
 You can also download FFmpeg development files for windows from  [Zeranoe](http://ffmpeg.zeranoe.com/builds)
@@ -22,17 +22,13 @@ OpenAL with OpenSL backend. Currently OpenSL code can not work correctly, but Op
 
 #### Ubuntu
 
-PortAudio or OpenAL. To enable all supported features, you must install XVideo and VAAPI dev packages.
+OpenAL. To enable all supported features, you must install XVideo and VAAPI dev packages.
 
-    sudo apt-get install portaudio19-dev libopenal-dev libva-dev libxv-dev
+    sudo apt-get install libopenal-dev libva-dev libxv-dev
 
 You may have to install vaapi driver to let it work in runtime
 
     sudo apt-get install libva-intel-vaapi-driver
-
-On ubuntu >= 14.04, we can use system's libav library. use apt-get to install all libav development packages.
-
-On ubuntu < 14.04, ffmpeg's libswersample or libavresample is missing, so you can't use system's ffmpeg.
 
 
 ## 1. Setup the environment
