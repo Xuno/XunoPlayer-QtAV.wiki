@@ -26,10 +26,7 @@ OpenAL. To enable all supported features, you must install XVideo and VA-API dev
 
     sudo apt-get install libopenal-dev libva-dev libxv-dev
 
-You may have to install VA-API drivers to make VA-API available at runtime
-
-    # For Intel cards
-    sudo apt-get install libva-intel-vaapi-driver
+You may have to install VA-API drivers to make VA-API available at runtime. See https://github.com/wang-bin/QtAV/wiki/Enable-Hardware-Decoding
 
 
 ## 1. Setup the environment
