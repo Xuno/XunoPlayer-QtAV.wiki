@@ -1,6 +1,6 @@
 ## 0. Prerequisites
 
-FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended (that's what i use). If you use libav, you can not use dxva, vaapi, vda and libavfilter.
+FFmpeg (>=1.0) or Libav (>=9.0) is always required. The latest FFmpeg release is recommended (that's what i use). If you use libav, you vaapi can not work in C++ apps and libavfilter does not work.
 
 You can download precompiled FFmpeg from [QtAV sourceforge page](https://sourceforge.net/projects/qtav/files/depends/FFmpeg), or if you are using Windows you can also download FFmpeg development files from [Zeranoe](http://ffmpeg.zeranoe.com/builds).
 
@@ -95,6 +95,14 @@ _WARNING_: If you are in windows mingw with sh.exe environment, you may need run
 
 use make, jom, nmake or QtCreator to build it.
 
+
+## Build Debian Packages
+
+run
+
+    debuild -us -uc
+
+in QtAV source tree
 
 
 ## Build in Windows
