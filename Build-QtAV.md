@@ -35,11 +35,11 @@ You **MUST** let your compiler know where FFmpeg headers and libraries are. Othe
 
 Choose one of the following methods.
 
-### Put FFmpeg headers and libs into Qt directories
+#### Put FFmpeg headers and libs into Qt directories
 
 This is the simplest and best way to let compilers find ffmpeg and other depend libraries. Qt header dir and library dir is always be searched. This should work for all platforms, including android, iOS and meego.
 
-### Use Environment Vars
+#### Use Environment Vars
 
 On Windows, Visual Studio will search headers in `%INCLUDE%` and search libraries in `%LIB%`, so you can set the environment like below if your compile in command line:
 
