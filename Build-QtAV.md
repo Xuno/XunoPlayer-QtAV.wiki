@@ -93,20 +93,11 @@ _WARNING_: If you are in windows mingw with sh.exe environment, you may need run
 use make, jom, nmake or QtCreator to build it.
 
 
-## Build Debian Packages
-
-run
-
-    debuild -us -uc
-
-in QtAV source tree
-
-
-## Build in Windows
+### Build on Windows
 
 You MUST setup the environment before qmake as mention at the beginning.
 
-### Build In Visual Studio
+#### Build in Visual Studio
 
 I don't put any vs project file in QtAV, because it's easy to create by qmake.  
 
@@ -118,13 +109,24 @@ Then sln and vcxproj(vcproj) files will be created. Open QtAV.sln in your Visual
 
 Another solution is using Qt vs plugin. It will help you to load qmake projects(not tested).
 
-### Build In QtCreator With MSVC
+#### Build In QtCreator With MSVC
 
 QtCreator will detect VC compiler if it is installed. So it's easy to build in QtCreator
 
 
-### Build in Command Line VC
+#### Build in Command Line VC
 
 I have got VC compiler and win sdk from latest VS2012 Update1. You can download it from http://qtbuild.googlecode.com/files/vs2012-x86.7z
 
 The environment is small but has the almost complete functionality for developing C++. At least it can build Qt.
+
+
+
+## Build Debian Packages
+
+run
+
+    debuild -us -uc
+
+in QtAV source tree
+
