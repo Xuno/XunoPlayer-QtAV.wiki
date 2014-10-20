@@ -1,8 +1,10 @@
 ## User
 
-### VAAPI
+### VA-API
 
-Install libva-dev, libva-intel-vaapi-driver(intel gpu), xvba-va-driver(ATI), vdpau-va-driver(NVIDIA)
+Install vainfo libva-dev, libva-intel-vaapi-driver(intel gpu), xvba-va-driver(ATI), vdpau-va-driver(NVIDIA)
+
+If vainfo works, then QtAV should work with VA-API
 
 ### CUDA
 
