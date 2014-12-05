@@ -1,4 +1,4 @@
-Welcome to the Xuno-QtAV wiki!
+!Welcome to the Xuno-QtAV wiki!
 
 This is forked project [wang-bin/QtAV](https://github.com/wang-bin/QtAV) for add some new functions.
 
@@ -18,16 +18,15 @@ This is forked project [wang-bin/QtAV](https://github.com/wang-bin/QtAV) for add
 1. Block sliders (GammaRGB, Sharp) uses OpenGL render
 
 Main Menu
-[xplayer-01.png]
+[http://www.xuno.com/images/github/xplayer-01.png]
 
 Menu of Color space
-[xplayer-02.png]
+[http://www.xuno.com/images/github/xplayer-02.png]
 
 XunoBrowser loading
-[xplayer-03.png]
+[http://www.xuno.com/images/github/xplayer-03.png]
 
 XunoBrowser
-[xplayer-04.png]
+[http://www.xuno.com/images/github/xplayer-04.png]
 
  
-
