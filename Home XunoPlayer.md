@@ -1,4 +1,4 @@
-!Welcome to the Xuno-QtAV wiki!
+Welcome to the Xuno-QtAV wiki!
 
 This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with enhanced user functions and dynamic video filter support.
 
