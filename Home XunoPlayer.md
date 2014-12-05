@@ -8,7 +8,7 @@ This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with
 1. Added OpenGL - video color control (OpenGL Shaders):
  * GammaRGB
  * Sharpen
-1. Video color presets, load/save in Color Space settings
+1. Video color presets, load/save in color space settings
 1. Load remote dynamic filter configuration settings for each selected video file
 1. Zoom/Pan video by mouse, ESC does not close app, just exit from Full Screen play
 1. In code defined methods for zoom, bi-cubic methods by OpenGL Shaders
@@ -20,7 +20,7 @@ Main Menu
 
 ![](http://www.xuno.com/images/github/xplayer-01.png)
 
-Menu of Color space
+Color space menu
 
 ![](http://www.xuno.com/images/github/xplayer-02.png)
 
