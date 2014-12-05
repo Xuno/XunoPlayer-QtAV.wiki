@@ -18,15 +18,19 @@ This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with
 1. Block sliders (GammaRGB, Sharp) uses OpenGL render
 
 Main Menu
-[http://www.xuno.com/images/github/xplayer-01.png]
+
+![](http://www.xuno.com/images/github/xplayer-01.png)
 
 Menu of Color space
-[http://www.xuno.com/images/github/xplayer-02.png]
+
+![](http://www.xuno.com/images/github/xplayer-02.png)
 
 XunoBrowser loading
-[http://www.xuno.com/images/github/xplayer-03.png]
+
+![](http://www.xuno.com/images/github/xplayer-03.png)
 
 XunoBrowser
-[http://www.xuno.com/images/github/xplayer-04.png]
+
+![](http://www.xuno.com/images/github/xplayer-04.png)
 
  
