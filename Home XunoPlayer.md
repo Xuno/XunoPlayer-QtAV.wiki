@@ -1,4 +1,4 @@
-![XunoPlayer](XunoPlayer.png) 
+![XunoPlayer](http://www.xuno.com/images/XunoPlayer.png) 
 
 Welcome to the Xuno-QtAV wiki!
 
