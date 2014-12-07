@@ -6,15 +6,15 @@ This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with
 
 #XunoPlayer features v0.07-1.4.1
 
-1. Xuno Browser - internal browser that displays remote html based graphical playlist 
-1. Added OpenGL - video color space control (OpenGL Shaders):
+1. Xuno Browser - embedded browser that displays remote HTML based graphical playlist 
+1. Added OpenGL - Menu/Color space control (OpenGL Shaders):
  * GammaRGB
  * Sharpen
-1. Video color presets, load/save in color space settings
+1. Menu/Color space presets, load/save four different settings
 1. Load remote dynamic filter configuration settings for each selected video file
 1. Zoom/Pan video by mouse, ESC exits from Full Screen mode
-1. In code defined methods for zoom, bi-cubic methods by OpenGL Shaders
-1. Playlist improvement by using http:// information
+1. In code defined methods for zoom, bi-cubic method by OpenGL Shaders
+1. Menu/Playlist improvement by using http:// information
 1. Player window size set by video resolution
 1. Modified menu buttons layout
 
