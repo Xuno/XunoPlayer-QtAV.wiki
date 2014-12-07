@@ -12,7 +12,7 @@ This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with
  * Sharpen
 1. Video color presets, load/save in color space settings
 1. Load remote dynamic filter configuration settings for each selected video file
-1. Zoom/Pan video by mouse, ESC does not close app, just exit from Full Screen play
+1. Zoom/Pan video by mouse, ESC exits from Full Screen mode
 1. In code defined methods for zoom, bi-cubic methods by OpenGL Shaders
 1. Playlist improvement by using http:// information
 1. Player window size set by video resolution
