@@ -2,7 +2,7 @@
 
 Welcome to the Xuno-QtAV wiki!
 
-This is forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with enhanced user functions and dynamic video filter support.
+This is a forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with enhanced user functions and dynamic video filter support.
 
 #XunoPlayer features v0.07-1.4.1
 
