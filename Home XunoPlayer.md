@@ -4,7 +4,7 @@ Welcome to the Xuno-QtAV wiki!
 
 This is a forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) with enhanced user functions and dynamic video filter support.
 
-#XunoPlayer features v0.07-1.4.1
+#XunoPlayer features v0.10-1.4.1
 
 1. Xuno Browser - embedded browser that displays remote HTML based graphical playlist 
 1. Added OpenGL - Menu/Color space control (OpenGL Shaders):
@@ -17,6 +17,8 @@ This is a forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) wi
 1. Menu/Playlist improvement by using http:// information
 1. Player window size set by video resolution
 1. Modified menu buttons layout
+1. Image sequence playback
+1. Clock timing options
 
 Main Menu
 
