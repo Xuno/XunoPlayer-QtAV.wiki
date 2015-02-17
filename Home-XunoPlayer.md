@@ -38,7 +38,7 @@ XunoBrowser
 
 ![](http://www.xuno.com/images/github/xplayer-04.png)
 
-Web links fro XunoBrowser:
+Web links for XunoBrowser:
 
 ![xuno_weblink](https://cloud.githubusercontent.com/assets/9219334/6201507/42588f10-b4b7-11e4-8b6e-9779f0ed5ae3.PNG)
 
