@@ -19,16 +19,12 @@ Releases: https://github.com/Xuno/Xuno-QtAV/releases
 1. Menu/Playlist improvement by using http:// information
 1. Player window size set by video resolution
 1. Modified menu buttons layout
-1. Image sequence playback
+1. Image sequence playback and Frame Extractor
 1. Clock timing options
 
 Main Menu
 
 ![](http://www.xuno.com/images/github/xplayer-01.png)
-
-Color space menu
-
-![](http://www.xuno.com/images/github/xplayer-02.png)
 
 XunoBrowser loading
 
