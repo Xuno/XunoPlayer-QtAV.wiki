@@ -42,18 +42,15 @@ Setup customization:
 
 ![xuno_setup_weblink](https://cloud.githubusercontent.com/assets/9219334/6201508/4d55f718-b4b7-11e4-86cb-81694f535f03.PNG)
 
-Image sequence playback:
-
-![2014-12-13 2-10-34](https://cloud.githubusercontent.com/assets/9219334/5421492/5b58c5a6-826d-11e4-972d-8fbf94a921ea.png)
-
 .config for Custom filters:
 
 ![2014-12-17 2-00-57](https://cloud.githubusercontent.com/assets/9219334/5464449/3b0b5b7a-8591-11e4-97f2-32d3acffc54c.png)
 
 Playing and Extracting Image Sequences:
 
-This version includes all updates from upstream/master at this moment (commit 1ea9f66f1eb0aff49308531aa51f7e3a713b9e4b).
-Added GUI features for playing and extracting Image Sequences with additional options:
+Select Image sequence in the Menu.
+
+![2014-12-13 2-10-34](https://cloud.githubusercontent.com/assets/9219334/5421492/5b58c5a6-826d-11e4-972d-8fbf94a921ea.png)
 
 ![xuno-013](https://cloud.githubusercontent.com/assets/9219334/7148876/f26250f4-e30f-11e4-93b7-fe097f2839a2.PNG)
 
