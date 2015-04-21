@@ -50,6 +50,21 @@ Image sequence playback:
 
 ![2014-12-17 2-00-57](https://cloud.githubusercontent.com/assets/9219334/5464449/3b0b5b7a-8591-11e4-97f2-32d3acffc54c.png)
 
-Extracting Image Sequences:
+Playing and Extracting Image Sequences:
+
+This version includes all updates from upstream/master at this moment (commit 1ea9f66f1eb0aff49308531aa51f7e3a713b9e4b).
+Added GUI features for playing and extracting Image Sequences with additional options:
+
+![xuno-013](https://cloud.githubusercontent.com/assets/9219334/7148876/f26250f4-e30f-11e4-93b7-fe097f2839a2.PNG)
+
+For generating Image Sequences an optional "Frame Extractor"  menu was added that sets Start Frame and End Frame time slice of a video file.
+
+This menu is placed under the time-line so frames can be visually selected with single frame precision and is opened by clicking the "Enable Frame Extractor" button in /Menu/Image Sequence
+
+![xuno-013b](https://cloud.githubusercontent.com/assets/9219334/7149105/1ea464a2-e312-11e4-8b1a-17242ee2e428.PNG)
+
+Defined region of frames to be extracted is marked as a red line in time-line. This region can be played by pressing special play button.
+
+![xuno-013a](https://cloud.githubusercontent.com/assets/9219334/7149052/b1809b84-e311-11e4-9413-8714439d40b2.PNG)
 
 ![xuno-013d](https://cloud.githubusercontent.com/assets/9219334/7261237/bcbbd592-e878-11e4-8dfb-0e391e9fe11c.PNG) 
