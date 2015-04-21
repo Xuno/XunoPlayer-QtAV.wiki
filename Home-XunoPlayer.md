@@ -48,4 +48,8 @@ Image sequence playback:
 
 .config for Custom filters:
 
+Extracting Image Sequences:
+
+![xuno-013d](https://cloud.githubusercontent.com/assets/9219334/7261237/bcbbd592-e878-11e4-8dfb-0e391e9fe11c.PNG) 
+
 ![2014-12-17 2-00-57](https://cloud.githubusercontent.com/assets/9219334/5464449/3b0b5b7a-8591-11e4-97f2-32d3acffc54c.png)
