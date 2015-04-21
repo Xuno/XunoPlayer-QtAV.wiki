@@ -52,13 +52,13 @@ Select Image sequence in the Menu.
 
 ![2014-12-13 2-10-34](https://cloud.githubusercontent.com/assets/9219334/5421492/5b58c5a6-826d-11e4-972d-8fbf94a921ea.png)
 
-![xuno-013](https://cloud.githubusercontent.com/assets/9219334/7148876/f26250f4-e30f-11e4-93b7-fe097f2839a2.PNG)
+![xuno-013b](https://cloud.githubusercontent.com/assets/9219334/7149105/1ea464a2-e312-11e4-8b1a-17242ee2e428.PNG)
 
 For generating Image Sequences an optional "Frame Extractor"  menu was added that sets Start Frame and End Frame time slice of a video file.
 
 This menu is placed under the time-line so frames can be visually selected with single frame precision and is opened by clicking the "Enable Frame Extractor" button in /Menu/Image Sequence
 
-![xuno-013b](https://cloud.githubusercontent.com/assets/9219334/7149105/1ea464a2-e312-11e4-8b1a-17242ee2e428.PNG)
+![xuno-013](https://cloud.githubusercontent.com/assets/9219334/7148876/f26250f4-e30f-11e4-93b7-fe097f2839a2.PNG)
 
 Defined region of frames to be extracted is marked as a red line in time-line. This region can be played by pressing special play button.
 
