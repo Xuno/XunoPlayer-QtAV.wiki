@@ -6,7 +6,7 @@ This is a forked project of [wang-bin/QtAV](https://github.com/wang-bin/QtAV) wi
 
 Releases: https://github.com/Xuno/Xuno-QtAV/releases
 
-#XunoPlayer features v0.15-1.6.0
+#XunoPlayer™ features v0.15-1.6.0
 
 1. Xuno Browser - embedded browser that displays remote HTML based graphical playlist 
 1. Added OpenGL - Menu/Color space control (OpenGL Shaders):
@@ -26,15 +26,15 @@ Main Menu
 
 ![](http://www.xuno.com/images/github/xplayer-01.png)
 
-XunoBrowser loading
+XunoBrowser™ loading
 
 ![](http://www.xuno.com/images/github/xplayer-03.png)
 
-XunoBrowser
+XunoBrowser™
 
 ![](http://www.xuno.com/images/github/xplayer-04.png)
 
-Web links for XunoBrowser:
+Web links for XunoBrowser™:
 
 ![xuno_weblink](https://cloud.githubusercontent.com/assets/9219334/6201507/42588f10-b4b7-11e4-8b6e-9779f0ed5ae3.PNG)
 
