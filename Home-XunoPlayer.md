@@ -8,7 +8,7 @@ Releases: https://github.com/Xuno/Xuno-QtAV/releases
 
 #XunoPlayer™ features v0.15-1.6.0
 
-1. Xuno Browser - embedded browser that displays remote HTML based graphical playlist 
+1. XunoBrowser™ - embedded browser that displays remote HTML based graphical playlist 
 1. Added OpenGL - Menu/Color space control (OpenGL Shaders):
  * GammaRGB
  * Sharpen
