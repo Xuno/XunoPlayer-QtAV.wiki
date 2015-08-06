@@ -63,3 +63,8 @@ This menu is placed under the time-line so frames can be visually selected with 
 Defined region of frames to be extracted is marked as a red line in time-line. This region can be played by pressing special play button.
 
 ![xuno-013d](https://cloud.githubusercontent.com/assets/9219334/7261237/bcbbd592-e878-11e4-8dfb-0e391e9fe11c.PNG) 
+
+Floating XunoPlayer Controls
+
+![xuno-017-3](https://cloud.githubusercontent.com/assets/9219334/9124157/4bd6b350-3c9d-11e5-9578-dc9fb5009390.PNG)
+![xuno-017-1](https://cloud.githubusercontent.com/assets/9219334/9124165/57d76122-3c9d-11e5-8ab7-ae006e9b478e.PNG)
