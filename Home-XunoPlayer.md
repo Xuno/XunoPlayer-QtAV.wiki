@@ -21,7 +21,7 @@ Releases: https://github.com/Xuno/Xuno-QtAV/releases
 1. Modified menu buttons layout
 1. Image sequence playback and Frame Extractor
 1. Clock timing options
-1. Floatable Controls for Dual Display i.e. video on projector with controls on monitor 
+1. Floating Controls for Dual Display i.e. video on projector with controls on monitor 
 
 Main Menu
 
