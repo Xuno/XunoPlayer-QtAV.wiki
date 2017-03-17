@@ -14,11 +14,11 @@ Releases: https://github.com/Xuno/Xuno-QtAV/releases
  * Sharpen
 1. Menu/Color space presets, load/save four different settings
 1. Load remote dynamic filter configuration settings for each selected video file
-1. Zoom/Pan video by mouse, ESC exits from Full Screen mode
-1. In code defined methods for zoom, bi-cubic uses OpenGL Shaders
+1. Low overhead Adaptive Upscaling for large screen resolutions
 1. Menu/Playlist improvement by using http:// information
-1. Player window size set by video resolution
-1. Modified menu buttons layout
+1. Preset buttons for x1.5 & x2 upscaling
+1. Forced native resolution in smaller windows (N button)
+1. Zoom/Pan video by mouse, ESC exits from Full Screen mode
 1. Image sequence playback and Frame Extractor
 1. Clock timing options
 1. Floating Controls for Dual Display i.e. video on projector with controls on monitor 
